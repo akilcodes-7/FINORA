@@ -1,0 +1,17 @@
+{
+  "model_name": "finora_transaction_classifier",
+  "model_version": "v1.0.0",
+  "artifact_file": "model.joblib",
+  "artifact_sha256": "b87bddf95d7f5f1e391a71e9fa756dea8df47aa7fe31bf690d358f9e4f3780d6",
+  "classes_file": "classes.json",
+  "training_config_file": "training_config.json",
+  "evaluation_metrics_file": "evaluation_metrics.json",
+  "created_at": "2026-11-22T15:44:19.311043+00:00",
+  "status": "production_v1_candidate",
+  "taxonomy": "FINORA 14 Categories v1",
+  "accuracy_test": 0.9989,
+  "macro_f1_test": 0.9984,
+  "weighted_f1_test": 0.9989,
+  "accuracy_zero_shot": 0.9982,
+  "macro_f1_zero_shot": 0.998
+}

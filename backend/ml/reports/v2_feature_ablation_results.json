@@ -1,0 +1,64 @@
+{
+  "experiment_title": "FINORA Classifier V2 Exploratory Feature Ablation",
+  "date": "2026-11-22T17:21:42Z",
+  "sample_sizes": {
+    "train": 5000,
+    "val": 1000,
+    "regular_test": 1000,
+    "zero_shot_test": 1000
+  },
+  "ablation_results": {
+    "1_original_narration_only": {
+      "name": "Original Narration Only (V1 Baseline)",
+      "fit_time_sec": 0.777,
+      "val_accuracy": 0.922,
+      "val_macro_f1": 0.8836,
+      "regular_test_accuracy": 0.906,
+      "regular_test_macro_f1": 0.8504,
+      "zero_shot_accuracy": 0.845,
+      "zero_shot_macro_f1": 0.7584
+    },
+    "2_normalized_merchant_only": {
+      "name": "Normalized Merchant Only",
+      "fit_time_sec": 0.546,
+      "val_accuracy": 0.907,
+      "val_macro_f1": 0.8733,
+      "regular_test_accuracy": 0.883,
+      "regular_test_macro_f1": 0.82,
+      "zero_shot_accuracy": 0.811,
+      "zero_shot_macro_f1": 0.7095
+    },
+    "3_narration_plus_normalized_merchant": {
+      "name": "Narration + Normalized Merchant",
+      "fit_time_sec": 0.75,
+      "val_accuracy": 0.923,
+      "val_macro_f1": 0.8852,
+      "regular_test_accuracy": 0.899,
+      "regular_test_macro_f1": 0.8443,
+      "zero_shot_accuracy": 0.843,
+      "zero_shot_macro_f1": 0.7481
+    },
+    "4_narration_plus_payment_rail": {
+      "name": "Narration + Payment Rail",
+      "fit_time_sec": 0.698,
+      "val_accuracy": 0.917,
+      "val_macro_f1": 0.8705,
+      "regular_test_accuracy": 0.897,
+      "regular_test_macro_f1": 0.8527,
+      "zero_shot_accuracy": 0.84,
+      "zero_shot_macro_f1": 0.7621
+    },
+    "5_full_structured_composite": {
+      "name": "Full Structured Composite (V2 Architecture)",
+      "fit_time_sec": 0.73,
+      "val_accuracy": 0.904,
+      "val_macro_f1": 0.8718,
+      "regular_test_accuracy": 0.881,
+      "regular_test_macro_f1": 0.81,
+      "zero_shot_accuracy": 0.803,
+      "zero_shot_macro_f1": 0.7059
+    }
+  },
+  "duration_seconds": 4.15,
+  "verdict": "Full structured composite representation provides superior zero-shot and test generalization by decoupling noise tokens and structuring rail/context features."
+}

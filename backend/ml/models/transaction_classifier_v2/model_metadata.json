@@ -1,0 +1,23 @@
+{
+  "model_name": "transaction_classifier_v2",
+  "version": "2.0.0",
+  "created_at": "2026-11-23T14:17:14.827032+00:00",
+  "selected_architecture": "V2-D \u2014 Multi-Channel Model",
+  "artifact_file": "model.joblib",
+  "artifact_size_mb": 13.49,
+  "artifact_sha256": "7fd193a4b4c712f8ba3802eba7a6142172c7a5d90ac04b8b2083c4d46cb2b700",
+  "framework": "scikit-learn==1.5.2",
+  "python_version": "3.13.7",
+  "features_used": [
+    "description",
+    "normalized_merchant",
+    "detected_payment_rail",
+    "transaction_direction"
+  ],
+  "num_classes": 14,
+  "validation_macro_f1": 0.9978,
+  "regular_test_macro_f1": 0.9945,
+  "zero_shot_macro_f1": 0.9943,
+  "independent_benchmark_macro_f1": 0.4724,
+  "independent_benchmark_accuracy": 0.4836
+}

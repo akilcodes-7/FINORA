@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "production_active_version": "transaction_classifier_v1",
+  "versions": {
+    "tfidf_logreg_char_20261122T122007Z": {
+      "model_name": "transaction_categorizer",
+      "artifact": "artifacts\\transaction_categorizer\\tfidf_logreg_char_20261122T122007Z\\model.joblib",
+      "artifact_sha256": "9f6151a4ff1521e2038d150d5d7106f1cad3d734c593926cab986d06ffe2b598",
+      "model_card": "artifacts\\transaction_categorizer\\tfidf_logreg_char_20261122T122007Z\\model_card.json",
+      "dataset_revision": "8c1257ed776f74f83871a182ac06548efd8c1308",
+      "status": "research_only",
+      "test_macro_f1": 0.42374237662458214,
+      "test_accuracy": 0.43455497382198954,
+      "created_at": "2026-11-22T12:20:08.139522+00:00"
+    },
+    "transaction_classifier_v1": {
+      "model_name": "transaction_classifier",
+      "version": "1.0.0",
+      "artifact": "models/transaction_classifier_v1/model.joblib",
+      "artifact_sha256": "b87bddf95d7f5f1e391a71e9fa756dea8df47aa7fe31bf690d358f9e4f3780d6",
+      "metadata": "models/transaction_classifier_v1/model_metadata.json",
+      "status": "production",
+      "test_macro_f1": 0.9984,
+      "test_accuracy": 0.9989,
+      "zero_shot_macro_f1": 0.998,
+      "created_at": "2026-11-22T15:44:19.311043+00:00"
+    }
+  }
+}

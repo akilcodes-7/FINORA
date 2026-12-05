@@ -1,0 +1,162 @@
+{
+  "version": "1.0.0",
+  "created_at": "2026-11-22T20:00:00Z",
+  "name": "FINORA Financial Taxonomy v1",
+  "categories": [
+    {
+      "name": "Income",
+      "transaction_type": "income",
+      "is_essential": true,
+      "subcategories": [
+        "Salary & Wages",
+        "Freelance & Consulting",
+        "Investments & Dividends",
+        "Interest Income",
+        "Rental Income",
+        "Government & Benefits",
+        "Refunds & Reimbursements",
+        "Other Income"
+      ]
+    },
+    {
+      "name": "Housing",
+      "transaction_type": "expense",
+      "is_essential": true,
+      "subcategories": [
+        "Rent",
+        "Mortgage",
+        "Property Tax",
+        "Home Maintenance & Repairs",
+        "HOA Fees"
+      ]
+    },
+    {
+      "name": "Utilities",
+      "transaction_type": "expense",
+      "is_essential": true,
+      "subcategories": [
+        "Electricity & Power",
+        "Water & Sewage",
+        "Gas & Heating",
+        "Internet & Broadband",
+        "Mobile & Cellular"
+      ]
+    },
+    {
+      "name": "Food & Dining",
+      "transaction_type": "expense",
+      "is_essential": false,
+      "subcategories": [
+        "Restaurants & Dining Out",
+        "Food Delivery",
+        "Cafes & Coffee Shops",
+        "Bars & Nightlife",
+        "Fast Food"
+      ]
+    },
+    {
+      "name": "Groceries",
+      "transaction_type": "expense",
+      "is_essential": true,
+      "subcategories": [
+        "Supermarkets",
+        "Organic & Specialty Markets",
+        "Pantry & Wholesale",
+        "Local Produce & Bakeries"
+      ]
+    },
+    {
+      "name": "Transportation",
+      "transaction_type": "expense",
+      "is_essential": true,
+      "subcategories": [
+        "Public Transit & Metro",
+        "Rideshare & Taxis",
+        "Fuel & Gas Stations",
+        "Vehicle Maintenance & Service",
+        "Tolls & Parking",
+        "Flights & Trains"
+      ]
+    },
+    {
+      "name": "Shopping",
+      "transaction_type": "expense",
+      "is_essential": false,
+      "subcategories": [
+        "Online E-Commerce",
+        "Clothing & Apparel",
+        "Electronics & Gadgets",
+        "Home Goods & Furniture",
+        "Personal Accessories"
+      ]
+    },
+    {
+      "name": "Health & Fitness",
+      "transaction_type": "expense",
+      "is_essential": true,
+      "subcategories": [
+        "Gym & Fitness Clubs",
+        "Pharmacy & Prescriptions",
+        "Doctor & Medical Visits",
+        "Health & Life Insurance",
+        "Dental & Vision"
+      ]
+    },
+    {
+      "name": "Software & Subscriptions",
+      "transaction_type": "expense",
+      "is_essential": false,
+      "subcategories": [
+        "Cloud Infrastructure",
+        "Developer Tools & SaaS",
+        "Streaming Media & Audio",
+        "AI & Productivity Tools",
+        "Digital Publications & News"
+      ]
+    },
+    {
+      "name": "Lifestyle & Entertainment",
+      "transaction_type": "expense",
+      "is_essential": false,
+      "subcategories": [
+        "Concerts & Events",
+        "Hotels & Lodging",
+        "Movies & Cinema",
+        "Hobbies & Recreation",
+        "Gaming"
+      ]
+    },
+    {
+      "name": "Financial Services",
+      "transaction_type": "expense",
+      "is_essential": true,
+      "subcategories": [
+        "Bank Fees & Charges",
+        "Credit Card Payments",
+        "Loan Interest & Principal",
+        "Investment Transfers",
+        "Brokerage & Advisory"
+      ]
+    },
+    {
+      "name": "Education",
+      "transaction_type": "expense",
+      "is_essential": false,
+      "subcategories": [
+        "Tuition & University",
+        "Courses & Certifications",
+        "Books & Materials",
+        "EdTech Platforms"
+      ]
+    },
+    {
+      "name": "Uncategorized",
+      "transaction_type": "expense",
+      "is_essential": false,
+      "subcategories": [
+        "Review Required",
+        "General Expense"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "dataset_version": "2.0.0",
+  "total_records": 100000,
+  "splits": {
+    "train": {
+      "records": 69802,
+      "users": 1470,
+      "merchants": 27212
+    },
+    "val": {
+      "records": 14773,
+      "users": 315,
+      "merchants": 6738,
+      "merchant_overlap_pct": 31.75
+    },
+    "test": {
+      "records": 15425,
+      "users": 315,
+      "merchants": 7364,
+      "merchant_overlap_pct": 32.78
+    },
+    "test_zero_shot": {
+      "records": 5742,
+      "users": 297,
+      "merchants": 4950,
+      "merchant_overlap_pct": 0.0
+    }
+  },
+  "demographics": {
+    "india_records": 65558,
+    "india_percentage": 65.56,
+    "us_records": 29142,
+    "us_percentage": 29.14,
+    "global_records": 5300,
+    "global_percentage": 5.3
+  },
+  "merchant_intelligence": {
+    "total_unique_normalized": 36601,
+    "known_merchants": 5863,
+    "unknown_merchants": 94137,
+    "unknown_ratio_pct": 94.14,
+    "resolution_methods": {
+      "unresolved": 94137,
+      "safe_normalized": 5715,
+      "exact_canonical": 107,
+      "alias_match": 41
+    },
+    "confidence_tiers": {
+      "NONE": 94137,
+      "HIGH": 5863
+    }
+  },
+  "data_quality": {
+    "exact_duplicate_descriptions": 0,
+    "total_skeletons": 45104,
+    "persona_skeletons": 21530,
+    "test_skeleton_overlap_pct": 20.15,
+    "null_values_in_features": 0,
+    "target_label_in_features": false,
+    "independent_benchmark_overlap": 0
+  },
+  "categories": {
+    "Income": 19073,
+    "Financial Services": 15456,
+    "Health & Fitness": 13289,
+    "Food & Dining": 6976,
+    "Transportation": 6958,
+    "Groceries": 6166,
+    "Utilities": 5849,
+    "Housing": 5382,
+    "Shopping": 5325,
+    "Lifestyle & Entertainment": 4265,
+    "Software & Subscriptions": 4074,
+    "Agriculture": 3648,
+    "Education": 3035,
+    "Uncategorized": 504
+  },
+  "payment_rails": {
+    "UNKNOWN": 44178,
+    "UPI": 15379,
+    "POS": 13527,
+    "NEFT": 10753,
+    "IMPS": 5902,
+    "NACH": 5848,
+    "GATEWAY": 2260,
+    "ATM": 2153
+  },
+  "storage": {
+    "v2_dir_size_mb": 69.99,
+    "storage_percent_used": 0.68,
+    "storage_limit_gb": 10.0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model_id": "finora_transaction_classifier_v1",
+  "selected_architecture": "Model_C2_WordChar_CalibratedLinearSVM",
+  "selected_name": "Model C2 (Word + Char TF-IDF + Calibrated Linear SVM)",
+  "feature_input": "description",
+  "vectorizer": "Word (1,2) + Char_wb (3,5) FeatureUnion",
+  "classifier": "LinearSVC (calibrated with 3-fold cross validation)",
+  "random_state": 42,
+  "train_samples": 70030,
+  "val_samples": 15019,
+  "test_samples": 14951,
+  "zero_shot_samples": 5984,
+  "environment": {
+    "python": "3.13.7",
+    "scikit_learn": "1.7.2",
+    "joblib": "1.5.2"
+  }
+}

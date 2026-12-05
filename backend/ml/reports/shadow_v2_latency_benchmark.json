@@ -1,0 +1,61 @@
+{
+  "benchmark_timestamp": "2026-11-23T20:14:44.380496",
+  "sample_size": 1000,
+  "dataset_used": "D:\\FINORA_DATA\\v2\\splits\\test.parquet",
+  "cold_start": {
+    "model_load_ms": 2984.062,
+    "first_transaction_ms": 24.941
+  },
+  "v1_sequential_latency": {
+    "min_ms": 3.02,
+    "median_ms": 4.599,
+    "mean_ms": 4.58,
+    "p90_ms": 5.532,
+    "p95_ms": 5.868,
+    "p99_ms": 7.276,
+    "max_ms": 12.752
+  },
+  "v2_sequential_latency": {
+    "feature_extraction": {
+      "min_ms": 0.119,
+      "median_ms": 0.391,
+      "mean_ms": 0.403,
+      "p90_ms": 0.499,
+      "p95_ms": 0.545,
+      "p99_ms": 0.787,
+      "max_ms": 4.665
+    },
+    "model_inference": {
+      "min_ms": 7.181,
+      "median_ms": 10.489,
+      "mean_ms": 10.509,
+      "p90_ms": 12.39,
+      "p95_ms": 13.0,
+      "p99_ms": 15.61,
+      "max_ms": 26.414
+    },
+    "total_end_to_end": {
+      "min_ms": 7.425,
+      "median_ms": 10.907,
+      "mean_ms": 10.911,
+      "p90_ms": 12.846,
+      "p95_ms": 13.475,
+      "p99_ms": 16.077,
+      "max_ms": 31.079
+    }
+  },
+  "vectorized_batch_benchmark": {
+    "batch_size": 1000,
+    "total_batch_seconds": 0.2235,
+    "amortized_per_item_ms": 0.22351
+  },
+  "latency_explanation": {
+    "reported_training_latency_ms": 0.0039,
+    "measured_batch_amortized_ms": 0.22351,
+    "measured_sequential_median_ms": 10.907,
+    "measured_sequential_p95_ms": 13.475,
+    "sla_production_target_ms": 15.0,
+    "sla_status": "PASSED",
+    "root_cause_analysis": "The 0.0039 ms latency reported during V2 training represents amortized vectorized matrix operations across 15,425 records in scikit-learn/NumPy (0.06s / 15,425 rows). In single-transaction real-time production, per-call overhead consists of Python regex tokenization, merchant dictionary lookup, single-row DataFrame allocation, ColumnTransformer execution, and Platt calibration evaluation. The measured single-transaction warm median is 10.907 ms and P95 is 13.475 ms, safely within the 15 ms production budget."
+  }
+}

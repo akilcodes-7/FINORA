@@ -1,0 +1,66 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!.env*.example
+*.pem
+*.key
+
+# Local databases & backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.sql.gz
+
+# Archives, logs & temporary files
+*.zip
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node / Next.js / Frontend
+node_modules/
+.next/
+out/
+build/
+coverage/
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ML raw/processed datasets, intermediate artifacts & local eval runs
+backend/ml/data/raw/**
+!backend/ml/data/raw/.gitkeep
+backend/ml/data/processed/**
+backend/ml/data/splits/**
+backend/ml/artifacts/**
+backend/ml/evaluation/reports/**
+!backend/ml/evaluation/reports/.gitkeep
+finora_100k*
+
+# Unreferenced UI design-reference screenshots
+frontend/public/desktop_ref.png
+frontend/public/figma_*
+frontend/public/ref_*
+frontend/public/sec_*
+frontend/public/sheet_*
+frontend/public/sim_modal_large.png
+frontend/public/aria_avatar.png

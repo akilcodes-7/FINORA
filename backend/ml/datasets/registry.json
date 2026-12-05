@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "last_updated": "2026-11-22T20:00:00Z",
+  "datasets": [
+    {
+      "id": "sumeetgpt_indian_transaction_categorization_synthetic",
+      "name": "Synthetic Indian Bank Transaction Narrations",
+      "source": "https://huggingface.co/datasets/Sumeetgpt/indian-transaction-categorization-synthetic",
+      "license": "MIT",
+      "row_count": 970,
+      "status": "archived_prototype",
+      "intended_use": "baseline_comparison"
+    },
+    {
+      "id": "finora_synthetic_corpus_100k",
+      "name": "FINORA Financial Multi-Rail Corpus 100K",
+      "source": "internal://finora/ml/datasets/finora_100k.jsonl",
+      "license": "Proprietary / FINORA Internal Core",
+      "row_count": 105000,
+      "status": "production_training",
+      "intended_use": "primary_model_training",
+      "features": [
+        "description",
+        "clean_merchant",
+        "category",
+        "subcategory",
+        "amount",
+        "rail",
+        "transaction_type",
+        "is_essential"
+      ]
+    }
+  ]
+}

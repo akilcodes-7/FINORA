@@ -1,0 +1,965 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-11-22T22:00:00Z",
+  "description": "FINORA Canonical Merchant Seed Registry v1",
+  "merchants": [
+    {
+      "id": "m_amazon",
+      "canonical_name": "Amazon",
+      "aliases": [
+        "amazon marketplace",
+        "amzn mktplace",
+        "amzn mktplace in",
+        "amzn mktplace in ret",
+        "amazon retail",
+        "amzn in",
+        "amazon pay",
+        "amazon seller services",
+        "amazon india"
+      ],
+      "default_category": "Shopping",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_aws",
+      "canonical_name": "Amazon Web Services",
+      "aliases": [
+        "aws",
+        "aws cloud",
+        "aws cloud services",
+        "amazon web services inc",
+        "aws cloud svc in"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_apple",
+      "canonical_name": "Apple",
+      "aliases": [
+        "apple services",
+        "apple.com/bill",
+        "apple store",
+        "itunes",
+        "icloud",
+        "apple india"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_google",
+      "canonical_name": "Google",
+      "aliases": [
+        "google storage",
+        "google cloud",
+        "google services",
+        "google play",
+        "google pay",
+        "google workspace",
+        "google cloud services"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_netflix",
+      "canonical_name": "Netflix",
+      "aliases": [
+        "netflix entertainment",
+        "netflix entertainment in",
+        "netflix.com",
+        "netflix inc",
+        "netflix subscription"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_spotify",
+      "canonical_name": "Spotify",
+      "aliases": [
+        "spotify india",
+        "spotify premium",
+        "spotify ab",
+        "spotify audio"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_starbucks",
+      "canonical_name": "Starbucks",
+      "aliases": [
+        "starbucks coffee",
+        "tata starbucks",
+        "starbucks reserve",
+        "starbucks coffee roastery",
+        "starbucks india"
+      ],
+      "default_category": "Food & Dining",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_uber",
+      "canonical_name": "Uber",
+      "aliases": [
+        "uber india",
+        "uber trip",
+        "uber rides",
+        "uber systems",
+        "help.uber.com",
+        "uber india systems"
+      ],
+      "default_category": "Transportation",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_uber_eats",
+      "canonical_name": "Uber Eats",
+      "aliases": [
+        "uber eats india",
+        "ubereats",
+        "uber eats delivery"
+      ],
+      "default_category": "Food & Dining",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_whole_foods",
+      "canonical_name": "Whole Foods Market",
+      "aliases": [
+        "whole foods",
+        "wholefoods",
+        "whole foods mkt",
+        "whole foods market grocery"
+      ],
+      "default_category": "Groceries",
+      "country": "US",
+      "is_active": true
+    },
+    {
+      "id": "m_trader_joes",
+      "canonical_name": "Trader Joe's",
+      "aliases": [
+        "trader joes",
+        "trader joe",
+        "trader joes grocery"
+      ],
+      "default_category": "Groceries",
+      "country": "US",
+      "is_active": true
+    },
+    {
+      "id": "m_safeway",
+      "canonical_name": "Safeway",
+      "aliases": [
+        "safeway store",
+        "safeway supermarket",
+        "safeway groceries"
+      ],
+      "default_category": "Groceries",
+      "country": "US",
+      "is_active": true
+    },
+    {
+      "id": "m_blue_bottle",
+      "canonical_name": "Blue Bottle Coffee",
+      "aliases": [
+        "blue bottle",
+        "blue bottle cafe"
+      ],
+      "default_category": "Food & Dining",
+      "country": "US",
+      "is_active": true
+    },
+    {
+      "id": "m_sweetgreen",
+      "canonical_name": "Sweetgreen",
+      "aliases": [
+        "sweetgreen salads",
+        "sweet green"
+      ],
+      "default_category": "Food & Dining",
+      "country": "US",
+      "is_active": true
+    },
+    {
+      "id": "m_equinox",
+      "canonical_name": "Equinox",
+      "aliases": [
+        "equinox fitness",
+        "equinox gym",
+        "equinox health club"
+      ],
+      "default_category": "Health & Fitness",
+      "country": "US",
+      "is_active": true
+    },
+    {
+      "id": "m_lyft",
+      "canonical_name": "Lyft",
+      "aliases": [
+        "lyft ride",
+        "lyft inc",
+        "lyft rideshare"
+      ],
+      "default_category": "Transportation",
+      "country": "US",
+      "is_active": true
+    },
+    {
+      "id": "m_chevron",
+      "canonical_name": "Chevron",
+      "aliases": [
+        "chevron gas",
+        "chevron station",
+        "chevron fuel pump"
+      ],
+      "default_category": "Transportation",
+      "country": "US",
+      "is_active": true
+    },
+    {
+      "id": "m_swiggy",
+      "canonical_name": "Swiggy",
+      "aliases": [
+        "swiggy bundl",
+        "swiggy delivery",
+        "swiggy instamart",
+        "swiggy eats",
+        "swiggy orders",
+        "bundl technologies"
+      ],
+      "default_category": "Food & Dining",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_zomato",
+      "canonical_name": "Zomato",
+      "aliases": [
+        "zomato limited",
+        "zomato delivery",
+        "zomato order",
+        "zomato food"
+      ],
+      "default_category": "Food & Dining",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_blinkit",
+      "canonical_name": "Blinkit",
+      "aliases": [
+        "blinkit commerce",
+        "blinkit grocery",
+        "grofers",
+        "grofers india"
+      ],
+      "default_category": "Groceries",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_zepto",
+      "canonical_name": "Zepto",
+      "aliases": [
+        "zepto marketplace",
+        "zepto consumer goods",
+        "kirana kart",
+        "zepto grocery"
+      ],
+      "default_category": "Groceries",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_dmart",
+      "canonical_name": "DMart",
+      "aliases": [
+        "avenue supermarts",
+        "dmart ready",
+        "dmart retail",
+        "d mart",
+        "d-mart"
+      ],
+      "default_category": "Groceries",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_reliance_smart",
+      "canonical_name": "Reliance Smart Bazaar",
+      "aliases": [
+        "reliance smart",
+        "smart bazaar",
+        "reliance fresh",
+        "reliance retail supermarket"
+      ],
+      "default_category": "Groceries",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_flipkart",
+      "canonical_name": "Flipkart",
+      "aliases": [
+        "flipkart internet",
+        "flipkart payments",
+        "flipkart order",
+        "flipkart marketplace"
+      ],
+      "default_category": "Shopping",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_myntra",
+      "canonical_name": "Myntra",
+      "aliases": [
+        "myntra designs",
+        "myntra fashion",
+        "myntra retail",
+        "myntra designs private ltd"
+      ],
+      "default_category": "Shopping",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_croma",
+      "canonical_name": "Croma",
+      "aliases": [
+        "croma electronics",
+        "infiniti retail",
+        "croma megastore",
+        "croma retail"
+      ],
+      "default_category": "Shopping",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_nykaa",
+      "canonical_name": "Nykaa",
+      "aliases": [
+        "fsn ecommerce",
+        "nykaa retail",
+        "nykaa beauty",
+        "fsn ecommerce ventures"
+      ],
+      "default_category": "Shopping",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_ola",
+      "canonical_name": "Ola Cabs",
+      "aliases": [
+        "ani technologies",
+        "ola cab",
+        "olacabs",
+        "ola money",
+        "ola ride"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_rapido",
+      "canonical_name": "Rapido",
+      "aliases": [
+        "roppen transportation",
+        "rapido bike taxi",
+        "rapido auto",
+        "rapido roads"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_irctc",
+      "canonical_name": "IRCTC",
+      "aliases": [
+        "indian railway irctc",
+        "irctc web ticketing",
+        "irctc train",
+        "irctc railway ticket"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_indigo",
+      "canonical_name": "IndiGo",
+      "aliases": [
+        "interglobe aviation",
+        "indigo air",
+        "indigo 6e",
+        "indigo airlines"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_air_india",
+      "canonical_name": "Air India",
+      "aliases": [
+        "air india limited",
+        "air india tickets",
+        "air india flight"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_iocl",
+      "canonical_name": "Indian Oil",
+      "aliases": [
+        "iocl",
+        "iocl coco",
+        "indian oil corp",
+        "indian oil petrol",
+        "indane",
+        "indane refill"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_bpcl",
+      "canonical_name": "Bharat Petroleum",
+      "aliases": [
+        "bpcl",
+        "bharat petroleum pump",
+        "bharat gas",
+        "bharat gas cylinder"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_hpcl",
+      "canonical_name": "Hindustan Petroleum",
+      "aliases": [
+        "hpcl",
+        "hpcl retail",
+        "hp gas",
+        "hp petrol pump"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_dmrc",
+      "canonical_name": "Delhi Metro",
+      "aliases": [
+        "dmrc",
+        "delhi metro rail",
+        "dmrc metro smartcard",
+        "dmrc card"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_bmrcl",
+      "canonical_name": "Bangalore Metro",
+      "aliases": [
+        "bmrcl",
+        "namma metro",
+        "bangalore metro rail",
+        "bmrcl metro smartcard"
+      ],
+      "default_category": "Transportation",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_bescom",
+      "canonical_name": "BESCOM",
+      "aliases": [
+        "bangalore electricity",
+        "bescom online",
+        "bescom utility",
+        "bescom electricity"
+      ],
+      "default_category": "Utilities",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_tata_power",
+      "canonical_name": "Tata Power",
+      "aliases": [
+        "tata power ddl",
+        "tata power delhi",
+        "tata power electricity",
+        "tata power co"
+      ],
+      "default_category": "Utilities",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_airtel",
+      "canonical_name": "Airtel",
+      "aliases": [
+        "bharti airtel",
+        "airtel prepaid",
+        "airtel postpaid",
+        "airtel broadband",
+        "airtel digital tv",
+        "airtel recharge"
+      ],
+      "default_category": "Utilities",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_jio",
+      "canonical_name": "Jio",
+      "aliases": [
+        "reliance jio",
+        "jio prepaid",
+        "jio postpaid",
+        "jio fiber",
+        "jio mobile recharge"
+      ],
+      "default_category": "Utilities",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_apollo_pharmacy",
+      "canonical_name": "Apollo Pharmacy",
+      "aliases": [
+        "apollo pharmacies",
+        "apollo pharmacy retail",
+        "apollo hospital pharmacy",
+        "apollo healthcare"
+      ],
+      "default_category": "Health & Fitness",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_medplus",
+      "canonical_name": "MedPlus",
+      "aliases": [
+        "medplus pharmacy",
+        "medplus health",
+        "medplus pharma"
+      ],
+      "default_category": "Health & Fitness",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_1mg",
+      "canonical_name": "Tata 1mg",
+      "aliases": [
+        "1mg healthcare",
+        "1mg technologies",
+        "tata 1mg healthcare",
+        "1mg"
+      ],
+      "default_category": "Health & Fitness",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_dr_lal",
+      "canonical_name": "Dr Lal PathLabs",
+      "aliases": [
+        "dr lal path labs",
+        "lal pathlabs",
+        "dr lal pathlabs diagnostics"
+      ],
+      "default_category": "Health & Fitness",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_cultfit",
+      "canonical_name": "Cult.fit",
+      "aliases": [
+        "curefit",
+        "cult fit",
+        "cult fitness",
+        "cult.fit healthcare"
+      ],
+      "default_category": "Health & Fitness",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_kaveri_seeds",
+      "canonical_name": "Kaveri Seeds",
+      "aliases": [
+        "kaveri seed company",
+        "kaveri seeds ltd",
+        "kaveri seed co",
+        "kaveri seed"
+      ],
+      "default_category": "Agriculture",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_iffco",
+      "canonical_name": "IFFCO",
+      "aliases": [
+        "iffco e-bazar",
+        "iffco bazar",
+        "iffco fertilizers",
+        "iffco kisan"
+      ],
+      "default_category": "Agriculture",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_coromandel",
+      "canonical_name": "Coromandel International",
+      "aliases": [
+        "coromandel agri",
+        "coromandel fertilizers",
+        "coromandel agro chemicals"
+      ],
+      "default_category": "Agriculture",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_mahyco",
+      "canonical_name": "Mahyco",
+      "aliases": [
+        "mahyco seeds",
+        "mahyco hybrid",
+        "mahyco hybrid seeds"
+      ],
+      "default_category": "Agriculture",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_amul",
+      "canonical_name": "Amul",
+      "aliases": [
+        "anand milk union",
+        "amul dairy",
+        "amul milk",
+        "amul depot"
+      ],
+      "default_category": "Groceries",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_allen",
+      "canonical_name": "Allen Career Institute",
+      "aliases": [
+        "allen kota",
+        "allen coaching",
+        "allen career"
+      ],
+      "default_category": "Education",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_fiitjee",
+      "canonical_name": "FIITJEE",
+      "aliases": [
+        "fiitjee limited",
+        "fiitjee coaching",
+        "fiitjee entrance"
+      ],
+      "default_category": "Education",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_aakash",
+      "canonical_name": "Aakash Educational Services",
+      "aliases": [
+        "aakash institute",
+        "aakash byjus",
+        "aakash edu"
+      ],
+      "default_category": "Education",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_unacademy",
+      "canonical_name": "Unacademy",
+      "aliases": [
+        "sorting hat technologies",
+        "unacademy plus",
+        "unacademy subscription"
+      ],
+      "default_category": "Education",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_zoho",
+      "canonical_name": "Zoho",
+      "aliases": [
+        "zoho corp",
+        "zoho corporation",
+        "zoho mail",
+        "zoho crm"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_github",
+      "canonical_name": "GitHub",
+      "aliases": [
+        "github inc",
+        "github subscription",
+        "github enterprise"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_openai",
+      "canonical_name": "OpenAI",
+      "aliases": [
+        "chatgpt plus",
+        "openai llc",
+        "chatgpt",
+        "openai api"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_canva",
+      "canonical_name": "Canva",
+      "aliases": [
+        "canva pty",
+        "canva pro",
+        "canva design"
+      ],
+      "default_category": "Software & Subscriptions",
+      "country": "GLOBAL",
+      "is_active": true
+    },
+    {
+      "id": "m_zerodha",
+      "canonical_name": "Zerodha",
+      "aliases": [
+        "zerodha broking",
+        "zerodha commodities",
+        "zerodha kite"
+      ],
+      "default_category": "Financial Services",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_groww",
+      "canonical_name": "Groww",
+      "aliases": [
+        "nextbillion technology",
+        "groww invest",
+        "groww mutual fund"
+      ],
+      "default_category": "Financial Services",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_cred",
+      "canonical_name": "CRED",
+      "aliases": [
+        "dreamplug technologies",
+        "cred.club",
+        "cred app"
+      ],
+      "default_category": "Financial Services",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_a2b",
+      "canonical_name": "Adyar Ananda Bhavan",
+      "aliases": [
+        "a2b",
+        "adyar ananda bhavan",
+        "a2b restaurant",
+        "adyar ananda bhavan sweets"
+      ],
+      "default_category": "Food & Dining",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_nilgiris",
+      "canonical_name": "Nilgiris",
+      "aliases": [
+        "nilgiris",
+        "nilgiris supermarket",
+        "nilgiris dairy",
+        "nilgiris store"
+      ],
+      "default_category": "Groceries",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_msedcl",
+      "canonical_name": "MSEDCL",
+      "aliases": [
+        "msedcl",
+        "mahadiscom",
+        "mahavitaran",
+        "msedcl bill"
+      ],
+      "default_category": "Utilities",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_act_fibernet",
+      "canonical_name": "ACT Fibernet",
+      "aliases": [
+        "act fibernet",
+        "atria convergence",
+        "act broadband",
+        "actcorp"
+      ],
+      "default_category": "Utilities",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_hotstar",
+      "canonical_name": "Disney+ Hotstar",
+      "aliases": [
+        "hotstar",
+        "disney hotstar",
+        "disney+ hotstar",
+        "novi digital"
+      ],
+      "default_category": "Subscription",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_bigbasket",
+      "canonical_name": "BigBasket",
+      "aliases": [
+        "bigbasket",
+        "supermarket grocery supplies",
+        "bbnow",
+        "bb daily"
+      ],
+      "default_category": "Groceries",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_irctc",
+      "canonical_name": "IRCTC",
+      "aliases": [
+        "irctc",
+        "indian railways",
+        "irctc rail",
+        "irctc eticketing"
+      ],
+      "default_category": "Travel",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_fastag",
+      "canonical_name": "NHAI FASTag",
+      "aliases": [
+        "fastag",
+        "nhai fastag",
+        "ihmcl fastag",
+        "netc fastag"
+      ],
+      "default_category": "Transport",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_1mg",
+      "canonical_name": "Tata 1mg",
+      "aliases": [
+        "1mg",
+        "tata 1mg",
+        "1mg technologies"
+      ],
+      "default_category": "Healthcare",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_pharmeasy",
+      "canonical_name": "PharmEasy",
+      "aliases": [
+        "pharmeasy",
+        "axelia solutions",
+        "pharmeasy pharmacy"
+      ],
+      "default_category": "Healthcare",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_nykaa",
+      "canonical_name": "Nykaa",
+      "aliases": [
+        "nykaa",
+        "fsn ecommerce",
+        "nykaa fashion"
+      ],
+      "default_category": "Shopping",
+      "country": "IN",
+      "is_active": true
+    },
+    {
+      "id": "m_makemytrip",
+      "canonical_name": "MakeMyTrip",
+      "aliases": [
+        "makemytrip",
+        "mmt",
+        "makemytrip india"
+      ],
+      "default_category": "Travel",
+      "country": "IN",
+      "is_active": true
+    }
+  ]
+}

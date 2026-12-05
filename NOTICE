@@ -1,0 +1,15 @@
+FINORA Financial Intelligence Platform
+Copyright (c) 2026 FINORA Project Contributors
+
+The MIT License in LICENSE applies exclusively to original source code,
+configuration, documentation, and synthetic generator scripts authored for
+the FINORA project.
+
+Third-party libraries, fonts, icons, and open-source components used by
+FINORA remain the property of their respective authors and are licensed under
+their own terms as documented in THIRD_PARTY_NOTICES.md.
+
+External or proprietary datasets (including the 100,000-record internal corpus
+and third-party raw/processed dataset downloads) are NOT distributed in this
+public repository. See THIRD_PARTY_NOTICES.md and backend/ml/data/registry.yaml
+for dataset provenance and exclusion details.

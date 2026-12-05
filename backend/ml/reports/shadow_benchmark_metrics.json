@@ -1,0 +1,132 @@
+{
+  "total_predictions": 1000,
+  "successful_predictions": 1000,
+  "skipped_predictions": 0,
+  "failed_predictions": 0,
+  "valid_evaluations_count": 1000,
+  "failure_rate": 0.0,
+  "skip_rate": 0.0,
+  "overall_agreement_rate": 0.998,
+  "confidence_stats": {
+    "min": 0.3597,
+    "max": 0.9818,
+    "mean": 0.9116,
+    "median": 0.9313,
+    "p90": 0.956,
+    "p95": 0.9648
+  },
+  "latency_stats_ms": {
+    "min_ms": 3.206,
+    "max_ms": 23.585,
+    "mean_ms": 6.676,
+    "median_ms": 6.104,
+    "p90_ms": 9.105,
+    "p95_ms": 10.788
+  },
+  "high_confidence_disagreements": {
+    "threshold": 0.85,
+    "count": 0,
+    "rate": 0.0,
+    "sample": []
+  },
+  "category_level_breakdown": {
+    "Education": {
+      "authoritative_count": 32,
+      "predicted_count": 31,
+      "agreements": 31,
+      "disagreements": 1,
+      "agreement_rate": 0.9688
+    },
+    "Financial Services": {
+      "authoritative_count": 152,
+      "predicted_count": 151,
+      "agreements": 151,
+      "disagreements": 1,
+      "agreement_rate": 0.9934
+    },
+    "Income": {
+      "authoritative_count": 162,
+      "predicted_count": 162,
+      "agreements": 162,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Transportation": {
+      "authoritative_count": 65,
+      "predicted_count": 66,
+      "agreements": 65,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Health & Fitness": {
+      "authoritative_count": 143,
+      "predicted_count": 143,
+      "agreements": 143,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Utilities": {
+      "authoritative_count": 57,
+      "predicted_count": 57,
+      "agreements": 57,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Food & Dining": {
+      "authoritative_count": 86,
+      "predicted_count": 87,
+      "agreements": 86,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Housing": {
+      "authoritative_count": 72,
+      "predicted_count": 72,
+      "agreements": 72,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Groceries": {
+      "authoritative_count": 67,
+      "predicted_count": 67,
+      "agreements": 67,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Shopping": {
+      "authoritative_count": 59,
+      "predicted_count": 59,
+      "agreements": 59,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Software & Subscriptions": {
+      "authoritative_count": 48,
+      "predicted_count": 48,
+      "agreements": 48,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Agriculture": {
+      "authoritative_count": 29,
+      "predicted_count": 29,
+      "agreements": 29,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Lifestyle & Entertainment": {
+      "authoritative_count": 26,
+      "predicted_count": 26,
+      "agreements": 26,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    },
+    "Uncategorized": {
+      "authoritative_count": 2,
+      "predicted_count": 2,
+      "agreements": 2,
+      "disagreements": 0,
+      "agreement_rate": 1.0
+    }
+  }
+}

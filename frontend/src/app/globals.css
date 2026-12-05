@@ -1,0 +1,345 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* =====================================================
+   FINORA DESIGN TOKENS — LIGHT THEME (DEFAULT)
+   ===================================================== */
+@layer base {
+  :root {
+    /* Typography Tokens */
+    --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --text-page-title: 1.75rem;
+    --text-figure-primary: 2.5rem;
+    --text-section-title: 1.125rem;
+    --text-card-title: 1rem;
+    --text-body: 0.9375rem;
+    --text-supporting: 0.8125rem;
+    --text-meta: 0.75rem;
+
+    /* Page & Surfaces */
+    --bg-base: #F3F7FC;
+    --surface: #FFFFFF;
+    --surface-2: #EAF1F8;
+    --surface-hover: #E2ECF6;
+    --surface-active: #D8E5F3;
+
+    /* Borders */
+    --border: #DCE6F0;
+    --border-strong: #C5D5E7;
+    --border-subtle: #EDF3FA;
+
+    /* Typography */
+    --text-primary: #172638;
+    --text-secondary: #6F8298;
+    --text-muted: #93A3B8;
+    --text-inverse: #FFFFFF;
+
+    /* Accents - Premium Automotive & Fintech Blue */
+    --primary-accent: #75A9E8;
+    --strong-accent: #3F82CC;
+    --blue-primary: #2563EB;
+    --blue-hover: #1D4ED8;
+    --blue-light: #EBF3FC;
+    --blue-muted: #F2F7FD;
+
+    /* Semantic Feedback */
+    --success: #16A085;
+    --success-light: #E6F8F4;
+    --success-text: #0E6856;
+    --warning: #E6A23C;
+    --warning-light: #FEF6E8;
+    --warning-text: #A86C14;
+    --danger: #E05B65;
+    --danger-light: #FCECEE;
+    --danger-text: #9E2B34;
+
+    /* Deep Navy */
+    --navy: #14243A;
+
+    /* Data Visualization */
+    --chart-income: #2563EB;
+    --chart-expense: #E05B65;
+    --chart-net: #16A085;
+    --chart-grid: #E8F0F8;
+
+    /* Refined Shadows */
+    --shadow-xs: 0 1px 2px rgba(23, 38, 56, 0.04);
+    --shadow-sm: 0 2px 5px rgba(23, 38, 56, 0.05), 0 1px 2px rgba(23, 38, 56, 0.03);
+    --shadow-md: 0 4px 14px rgba(23, 38, 56, 0.07), 0 2px 4px rgba(23, 38, 56, 0.03);
+    --shadow-lg: 0 12px 32px rgba(23, 38, 56, 0.09), 0 4px 8px rgba(23, 38, 56, 0.04);
+    --shadow-blue: 0 4px 16px rgba(37, 99, 235, 0.22);
+  }
+
+  /* =====================================================
+     DARK THEME — SOPHISTICATED DEEP NAVY & SLATE
+     ===================================================== */
+  [data-theme="dark"] {
+    --bg-base: #0B131F;
+    --surface: #131E2E;
+    --surface-2: #1A283D;
+    --surface-hover: #203149;
+    --surface-active: #263955;
+
+    --border: #22334A;
+    --border-strong: #2E4463;
+    --border-subtle: #172437;
+
+    --text-primary: #E8F0F8;
+    --text-secondary: #8295AD;
+    --text-muted: #526680;
+    --text-inverse: #0B131F;
+
+    --primary-accent: #60A5FA;
+    --strong-accent: #3B82F6;
+    --blue-primary: #3B82F6;
+    --blue-hover: #60A5FA;
+    --blue-light: rgba(59, 130, 246, 0.16);
+    --blue-muted: rgba(59, 130, 246, 0.08);
+
+    --success: #34D399;
+    --success-light: rgba(52, 211, 153, 0.14);
+    --success-text: #6EE7B7;
+    --warning: #FBBF24;
+    --warning-light: rgba(251, 191, 36, 0.14);
+    --warning-text: #FDE68A;
+    --danger: #F87171;
+    --danger-light: rgba(248, 113, 113, 0.14);
+    --danger-text: #FCA5A5;
+
+    --navy: #DBEAFE;
+
+    --chart-income: #3B82F6;
+    --chart-expense: #F87171;
+    --chart-net: #34D399;
+    --chart-grid: #1A283D;
+
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.32);
+    --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 14px 40px rgba(0, 0, 0, 0.5);
+    --shadow-blue: 0 4px 16px rgba(59, 130, 246, 0.3);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.22s cubic-bezier(0.16, 1, 0.3, 1), color 0.15s ease;
+  }
+
+  button,
+  input,
+  select,
+  textarea,
+  table {
+    font-family: inherit;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+
+  .recharts-wrapper,
+  .recharts-text,
+  .recharts-legend-item-text {
+    font-family: var(--font-sans) !important;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* =====================================================
+   FINORA TYPOGRAPHY SCALE HELPERS
+   ===================================================== */
+.finora-page-title {
+  font-size: var(--text-page-title);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.finora-figure-primary {
+  font-size: var(--text-figure-primary);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+
+.finora-section-title {
+  font-size: var(--text-section-title);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.finora-card-title {
+  font-size: var(--text-card-title);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.finora-body {
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.finora-supporting {
+  font-size: var(--text-supporting);
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.finora-meta {
+  font-size: var(--text-meta);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+/* =====================================================
+   FINTECH SCROLLBAR
+   ===================================================== */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* =====================================================
+   RANGE SLIDER
+   ===================================================== */
+input[type="range"] {
+  accent-color: var(--blue-primary);
+  width: 100%;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  background: var(--border);
+  height: 5px;
+  border-radius: 999px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: var(--blue-primary);
+  cursor: pointer;
+  margin-top: -6.5px;
+  border: 2px solid var(--surface);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 0 4px var(--blue-light);
+}
+
+/* =====================================================
+   REUSABLE FINTECH SURFACE CLASSES
+   ===================================================== */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.card-elevated {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+}
+
+.card-subtle {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* =====================================================
+   ANIMATIONS & KEYFRAMES
+   ===================================================== */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes aria-breath {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    filter: drop-shadow(0 0 14px rgba(37, 99, 235, 0.2));
+  }
+  50% {
+    transform: translateY(-3px) scale(1.01);
+    filter: drop-shadow(0 0 22px rgba(37, 99, 235, 0.35));
+  }
+}
+.animate-aria-breath { animation: aria-breath 4s ease-in-out infinite; }
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.85); }
+}
+.animate-pulse-dot { animation: pulse-dot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+
+/* Respect reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

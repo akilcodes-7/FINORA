@@ -1,0 +1,134 @@
+schema_version: 1
+reviewed_at: "2026-11-22"
+datasets:
+  - id: sumeetgpt_indian_transaction_categorization_synthetic
+    name: Synthetic Indian Bank Transaction Narrations
+    source: https://huggingface.co/datasets/Sumeetgpt/indian-transaction-categorization-synthetic
+    download_location: "https://huggingface.co/datasets/Sumeetgpt/indian-transaction-categorization-synthetic/resolve/8c1257ed776f74f83871a182ac06548efd8c1308/synthetic_indian_transactions.csv"
+    license: MIT (dataset card declaration; recheck at pinned revision)
+    download_timestamp: "2026-11-22"
+    version: v3
+    revision: 8c1257ed776f74f83871a182ac06548efd8c1308
+    sha256: b05043a303e4e5ef83d0140c884d9dffd15cac8dddab084a31d3a5a9d3abf589
+    size_bytes: 51884
+    row_count: 970
+    schema:
+      text: string
+      category: string (21 classes)
+    intended_model: transaction_category_classifier prototype only
+    preprocessing: preserve raw; Unicode NFC; trim/collapse whitespace; record dedupe and merchant/template groups
+    quality_assessment: Publisher states entirely synthetic UPI/NEFT/IMPS-like templates. 970 rows with 21 classes; small and generated from reusable merchant/template families; no real-world representativeness.
+    status: approved
+    notes: Approved for local prototype training only. Exact immutable revision and generator inspected. Card SHA-256 b9393fd6863fdbe1af0b12c702895a7517a7f789bff632c82094f11c90d128c8; generator SHA-256 7f18b351734e9b7367cc92aa7d53c6ca11c47096f9b0fe5b6deb56258dd83391. Synthetic metrics are not production evidence.
+  - id: karthik_eswar_duplicate_indian_synthetic
+    name: Duplicate of Synthetic Indian Bank Transaction Narrations
+    source: https://huggingface.co/datasets/Karthik-Eswar/indian-transaction-categorization-synthetic
+    download_location: null
+    license: MIT (dataset card declaration)
+    download_timestamp: null
+    version: duplicate source
+    revision: null
+    sha256: null
+    size_bytes: 77000
+    row_count: 810
+    schema: {text: string, category: string}
+    intended_model: none
+    preprocessing: none
+    quality_assessment: Repository declares duplicate of Sumeetgpt source; not independent evidence.
+    status: rejected
+  - id: dodatathings_us_bank_transaction_categories
+    name: US Bank Transaction Categories
+    source: https://huggingface.co/datasets/DoDataThings/us-bank-transaction-categories
+    download_location: "https://huggingface.co/datasets/DoDataThings/us-bank-transaction-categories/resolve/<revision>/"
+    license: MIT (dataset card declaration; verify file-level terms)
+    download_timestamp: null
+    version: null
+    revision: null
+    sha256: null
+    size_bytes: null
+    row_count: 16000
+    schema: {description: string, category: string}
+    intended_model: cross-domain robustness experiment only
+    preprocessing: inspect label mapping; split by merchant and format, never mix with India test
+    quality_assessment: Publisher labels synthetic US statement formats; domain/category shift from Indian rails.
+    status: pending_review
+  - id: rupeeroast_adapted_indian_transactions
+    name: RupeeRoast adapted Indian transactions
+    source: https://huggingface.co/datasets/shreya-var/adaption-rupeeroast-indian-transactions
+    download_location: null
+    license: unclear from inspected dataset card; require explicit license review
+    download_timestamp: null
+    version: viewer showed 10657 rows
+    revision: null
+    sha256: null
+    size_bytes: null
+    row_count: 10657
+    schema: {merchant: string, category: string, enhanced_prompt: string, enhanced_completion: string, amount_range: string, transaction_type: string, ...: mixed}
+    intended_model: none pending review
+    preprocessing: none
+    quality_assessment: Preview showed prompt/completion contamination and mixed multilingual content; license/provenance need verification.
+    status: rejected
+  - id: agami_indian_bank_statements
+    name: Indian Bank Statement Synthetic Dataset
+    source: https://huggingface.co/datasets/AgamiAI/Indian-Bank-Statements
+    download_location: "https://huggingface.co/datasets/AgamiAI/Indian-Bank-Statements/resolve/<revision>/"
+    license: Apache-2.0 (dataset card declaration; pin/recheck)
+    download_timestamp: null
+    version: null
+    revision: null
+    sha256: null
+    size_bytes: null
+    row_count: null
+    schema: pending file inspection; synthetic business statement JSON/PDF
+    intended_model: statement import/parser fixtures, not personal categorization
+    preprocessing: retain raw source; parse each format adapter with fixture manifest
+    quality_assessment: Publisher says synthetic business-current-account statements; not personal accounts, no fraud examples.
+    status: pending_review
+  - id: finee_indian_financial_entity_extraction
+    name: FinEE Dataset
+    source: https://huggingface.co/datasets/Ranjit0034/finee-dataset
+    download_location: null
+    license: Apache-2.0 (dataset card declaration; provenance and privacy review required)
+    download_timestamp: null
+    version: publisher states 152000+ samples
+    revision: null
+    sha256: null
+    size_bytes: null
+    row_count: null
+    schema: publisher describes bank messages and amount/type/account/bank/date/reference/merchant/category/balance fields
+    intended_model: possible extraction research only
+    preprocessing: none until provenance, PII and license review
+    quality_assessment: real-vs-synthetic status and sensitive fields require independent review; do not use before approval.
+    status: pending_review
+  - id: mendeley_moneyvis_anonymized_retail_transactions
+    name: MoneyVis anonymized retail bank transactions
+    source: https://data.mendeley.com/datasets/dnxtg6n4rv/1
+    download_location: null
+    license: CC BY 4.0 (publisher page declaration; confirm dataset files and attribution terms)
+    download_timestamp: null
+    version: 1
+    revision: null
+    sha256: null
+    size_bytes: null
+    row_count: 6500
+    schema: publisher describes date, type, description, debit, credit, balance; seven-year period from July 2015
+    intended_model: possible real-world robustness evaluation after privacy and provenance review
+    preprocessing: none until privacy, de-identification, and license review
+    quality_assessment: Publisher describes anonymized real-world retail bank data. Transaction type may not equal user spending category; single-account representativeness and re-identification risk need review.
+    status: pending_review
+  - id: kaggle_indian_banking_transactions_2019_2024
+    name: Indian Banking Transactions 2019-2024
+    source: https://www.kaggle.com/datasets
+    download_location: null
+    license: CC0 claimed by listing; confirm dataset-level terms before any use
+    download_timestamp: null
+    version: listing claims 550000 rows
+    revision: null
+    sha256: null
+    size_bytes: null
+    row_count: 550000
+    schema: listing describes transaction records with engineered fraud labels
+    intended_model: none for current categorization or anomaly evaluation
+    preprocessing: none
+    quality_assessment: Listing describes synthetic fraud labels generated from simple rules such as nighttime and high-amount transactions; target leakage and absent narration category labels make it unsuitable for current goals.
+    status: rejected

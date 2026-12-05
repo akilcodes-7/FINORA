@@ -1,0 +1,82 @@
+{
+  "version": "2.0.0",
+  "dataset_name": "FINORA Transaction Intelligence Dataset V2",
+  "created_at": "2026-11-22T22:50:00Z",
+  "seed": 42,
+  "target_records": 100000,
+  "sources": {
+    "finora_persona_engine": {
+      "target_count": 70000,
+      "origin": "FINORA_SYNTHETIC",
+      "demographics": "9 socio-economic personas with authentic Indian banking narrations and APMC/rural commerce"
+    },
+    "sumeetgpt_indian_synthetic": {
+      "target_count": 858,
+      "origin": "PUBLIC_SYNTHETIC",
+      "demographics": "Indian urban digital consumer benchmark"
+    },
+    "dodatathings_us_bank_v2": {
+      "target_count": 29142,
+      "origin": "PUBLIC_SYNTHETIC",
+      "demographics": "US retail banking benchmark"
+    }
+  },
+  "splits": {
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "grouping_key": "synthetic_user_id",
+    "zero_shot_key": "normalized_merchant"
+  },
+  "taxonomy": {
+    "categories_count": 14,
+    "version": "1.0.0",
+    "classes": [
+      "Agriculture",
+      "Education",
+      "Financial Services",
+      "Food & Dining",
+      "Groceries",
+      "Health & Fitness",
+      "Housing",
+      "Income",
+      "Lifestyle & Entertainment",
+      "Shopping",
+      "Software & Subscriptions",
+      "Transportation",
+      "Uncategorized",
+      "Utilities"
+    ]
+  },
+  "features": {
+    "version": "2.0.0",
+    "columns": [
+      "raw_narration",
+      "cleaned_narration",
+      "normalized_merchant",
+      "merchant_tokens",
+      "canonical_merchant",
+      "merchant_aliases",
+      "is_known_merchant",
+      "merchant_resolution_method",
+      "merchant_confidence",
+      "merchant_confidence_tier",
+      "detected_payment_rail",
+      "banking_prefix",
+      "transaction_direction",
+      "context_tokens",
+      "composite_feature_text"
+    ],
+    "leakage_protection": {
+      "exclude_registry_category": true,
+      "exclude_persona_occupation": true,
+      "exclude_independent_benchmark": true
+    }
+  },
+  "storage": {
+    "root_dir": "D:\\FINORA_DATA\\v2",
+    "canonical_parquet": "D:\\FINORA_DATA\\v2\\finora_transaction_v2_canonical.parquet",
+    "canonical_jsonl": "D:\\FINORA_DATA\\v2\\finora_transaction_v2_canonical.jsonl.gz",
+    "splits_dir": "D:\\FINORA_DATA\\v2\\splits"
+  }
+}

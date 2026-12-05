@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+finora.db
+ml/data/raw/**
+!ml/data/raw/.gitkeep
+ml/data/processed/**
+ml/data/splits/**
+ml/artifacts/**
+ml/evaluation/reports/**
+!ml/evaluation/reports/.gitkeep

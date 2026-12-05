@@ -1,0 +1,6245 @@
+{
+  "selected_model": "V2-D_MultiChannel",
+  "ranking": [
+    {
+      "key": "V2-D_MultiChannel",
+      "id": "V2-D",
+      "name": "V2-D \u2014 Multi-Channel Model",
+      "zero_shot_macro_f1": 0.9943,
+      "regular_test_macro_f1": 0.9945,
+      "val_macro_f1": 0.9978,
+      "fit_time": 34.4
+    },
+    {
+      "key": "V2-E_MultiChannel_Metadata",
+      "id": "V2-E",
+      "name": "V2-E \u2014 Multi-Channel + Merchant Resolution Metadata",
+      "zero_shot_macro_f1": 0.9943,
+      "regular_test_macro_f1": 0.9945,
+      "val_macro_f1": 0.9978,
+      "fit_time": 43.82
+    },
+    {
+      "key": "V2-C_Narration_NormalizedMerchant",
+      "id": "V2-C",
+      "name": "V2-C \u2014 Narration + Normalized Merchant",
+      "zero_shot_macro_f1": 0.9939,
+      "regular_test_macro_f1": 0.9937,
+      "val_macro_f1": 0.9968,
+      "fit_time": 31.93
+    },
+    {
+      "key": "V2-B_Narration_PaymentRail",
+      "id": "V2-B",
+      "name": "V2-B \u2014 Narration + Payment Rail",
+      "zero_shot_macro_f1": 0.9924,
+      "regular_test_macro_f1": 0.9945,
+      "val_macro_f1": 0.9973,
+      "fit_time": 29.39
+    },
+    {
+      "key": "V2-A_Narration_Baseline",
+      "id": "V2-A",
+      "name": "V2-A \u2014 Narration Baseline",
+      "zero_shot_macro_f1": 0.9917,
+      "regular_test_macro_f1": 0.9934,
+      "val_macro_f1": 0.9977,
+      "fit_time": 32.52
+    }
+  ],
+  "selected_metrics": {
+    "validation": {
+      "split": "validation",
+      "sample_count": 14773,
+      "accuracy": 0.9993,
+      "precision_macro": 0.9978,
+      "recall_macro": 0.9977,
+      "f1_macro": 0.9978,
+      "f1_weighted": 0.9993,
+      "mean_confidence": 0.9392,
+      "median_confidence": 0.953,
+      "inference_latency_ms": 0.464,
+      "per_category": {
+        "Agriculture": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 396
+        },
+        "Education": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 470
+        },
+        "Financial Services": {
+          "precision": 1.0,
+          "recall": 0.9995,
+          "f1": 0.9998,
+          "support": 2107
+        },
+        "Food & Dining": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1057
+        },
+        "Groceries": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 841
+        },
+        "Health & Fitness": {
+          "precision": 0.997,
+          "recall": 1.0,
+          "f1": 0.9985,
+          "support": 1999
+        },
+        "Housing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 860
+        },
+        "Income": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2807
+        },
+        "Lifestyle & Entertainment": {
+          "precision": 1.0,
+          "recall": 0.9986,
+          "f1": 0.9993,
+          "support": 722
+        },
+        "Shopping": {
+          "precision": 1.0,
+          "recall": 0.9929,
+          "f1": 0.9964,
+          "support": 845
+        },
+        "Software & Subscriptions": {
+          "precision": 0.9956,
+          "recall": 1.0,
+          "f1": 0.9978,
+          "support": 675
+        },
+        "Transportation": {
+          "precision": 1.0,
+          "recall": 0.9989,
+          "f1": 0.9995,
+          "support": 922
+        },
+        "Uncategorized": {
+          "precision": 0.9773,
+          "recall": 0.9773,
+          "f1": 0.9773,
+          "support": 88
+        },
+        "Utilities": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 984
+        }
+      },
+      "confusion_matrix": [
+        [
+          396,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          470,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2106,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1057,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          841,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1999,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          860,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2807,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          721,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          839,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          675,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          921,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          86,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          984
+        ]
+      ]
+    },
+    "regular_test": {
+      "split": "regular_test",
+      "sample_count": 15425,
+      "accuracy": 0.9992,
+      "precision_macro": 0.9938,
+      "recall_macro": 0.9953,
+      "f1_macro": 0.9945,
+      "f1_weighted": 0.9992,
+      "mean_confidence": 0.9369,
+      "median_confidence": 0.9524,
+      "inference_latency_ms": 0.4734,
+      "per_category": {
+        "Agriculture": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 630
+        },
+        "Education": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 443
+        },
+        "Financial Services": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2424
+        },
+        "Food & Dining": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 986
+        },
+        "Groceries": {
+          "precision": 0.999,
+          "recall": 1.0,
+          "f1": 0.9995,
+          "support": 1014
+        },
+        "Health & Fitness": {
+          "precision": 0.9968,
+          "recall": 0.9989,
+          "f1": 0.9979,
+          "support": 1876
+        },
+        "Housing": {
+          "precision": 0.9987,
+          "recall": 1.0,
+          "f1": 0.9994,
+          "support": 794
+        },
+        "Income": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 3016
+        },
+        "Lifestyle & Entertainment": {
+          "precision": 1.0,
+          "recall": 0.9986,
+          "f1": 0.9993,
+          "support": 719
+        },
+        "Shopping": {
+          "precision": 0.9975,
+          "recall": 0.9926,
+          "f1": 0.9951,
+          "support": 811
+        },
+        "Software & Subscriptions": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 584
+        },
+        "Transportation": {
+          "precision": 1.0,
+          "recall": 0.9984,
+          "f1": 0.9992,
+          "support": 1252
+        },
+        "Uncategorized": {
+          "precision": 0.9211,
+          "recall": 0.9459,
+          "f1": 0.9333,
+          "support": 37
+        },
+        "Utilities": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 839
+        }
+      },
+      "confusion_matrix": [
+        [
+          630,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          443,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2424,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          986,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1014,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1874,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          794,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3016,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          718,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          5,
+          0,
+          0,
+          0,
+          805,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          584,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1250,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          839
+        ]
+      ]
+    },
+    "zero_shot_test": {
+      "split": "zero_shot_test",
+      "sample_count": 5742,
+      "accuracy": 0.9988,
+      "precision_macro": 0.9925,
+      "recall_macro": 0.9962,
+      "f1_macro": 0.9943,
+      "f1_weighted": 0.9988,
+      "mean_confidence": 0.9236,
+      "median_confidence": 0.9486,
+      "inference_latency_ms": 0.4567,
+      "per_category": {
+        "Agriculture": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 453
+        },
+        "Education": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 243
+        },
+        "Financial Services": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 496
+        },
+        "Food & Dining": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 557
+        },
+        "Groceries": {
+          "precision": 0.9985,
+          "recall": 1.0,
+          "f1": 0.9993,
+          "support": 673
+        },
+        "Health & Fitness": {
+          "precision": 0.9978,
+          "recall": 0.9989,
+          "f1": 0.9984,
+          "support": 929
+        },
+        "Housing": {
+          "precision": 0.9848,
+          "recall": 1.0,
+          "f1": 0.9924,
+          "support": 65
+        },
+        "Income": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 717
+        },
+        "Lifestyle & Entertainment": {
+          "precision": 1.0,
+          "recall": 0.9925,
+          "f1": 0.9962,
+          "support": 133
+        },
+        "Shopping": {
+          "precision": 1.0,
+          "recall": 0.9885,
+          "f1": 0.9942,
+          "support": 174
+        },
+        "Software & Subscriptions": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 153
+        },
+        "Transportation": {
+          "precision": 1.0,
+          "recall": 0.997,
+          "f1": 0.9985,
+          "support": 664
+        },
+        "Uncategorized": {
+          "precision": 0.9143,
+          "recall": 0.9697,
+          "f1": 0.9412,
+          "support": 33
+        },
+        "Utilities": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 452
+        }
+      },
+      "confusion_matrix": [
+        [
+          453,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          243,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          496,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          557,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          673,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          928,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          65,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          717,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          132,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          172,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          153,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          662,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          452
+        ]
+      ]
+    },
+    "robustness_slices": {
+      "unknown_merchants": {
+        "count": 14491,
+        "macro_f1": 0.9943,
+        "accuracy": 0.9991
+      },
+      "indian_banking_narrations": {
+        "count": 9522,
+        "macro_f1": 0.9946,
+        "accuracy": 0.9995
+      },
+      "abbreviated_narrations": {
+        "count": 3618,
+        "macro_f1": 0.9779,
+        "accuracy": 0.9978
+      },
+      "noisy_narrations_with_codes": {
+        "count": 10508,
+        "macro_f1": 0.9995,
+        "accuracy": 0.9995
+      },
+      "no_obvious_keywords": {
+        "count": 8419,
+        "macro_f1": 0.9955,
+        "accuracy": 0.9989
+      },
+      "rail_upi": {
+        "count": 2055,
+        "macro_f1": 0.8961,
+        "accuracy": 0.9995
+      },
+      "rail_pos": {
+        "count": 1953,
+        "macro_f1": 1.0,
+        "accuracy": 1.0
+      },
+      "rail_neft": {
+        "count": 1569,
+        "macro_f1": 1.0,
+        "accuracy": 1.0
+      },
+      "rail_imps": {
+        "count": 1058,
+        "macro_f1": 1.0,
+        "accuracy": 1.0
+      },
+      "rail_nach": {
+        "count": 989,
+        "macro_f1": 0.8748,
+        "accuracy": 0.999
+      }
+    },
+    "confidence_error_analysis": {
+      "overall_error_count": 13,
+      "overall_error_rate": 0.0008,
+      "mean_confidence_correct": 0.9371,
+      "mean_confidence_incorrect": 0.7294,
+      "high_confidence_errors": {
+        "threshold_70": {
+          "threshold": 0.7,
+          "total_predictions": 15127,
+          "error_count": 8,
+          "error_rate": 0.0005,
+          "sample_errors": [
+            {
+              "description": "EMI GoibiboGURGAON",
+              "normalized_merchant": "emi goibibogurgaon",
+              "true_category": "Transportation",
+              "predicted_category": "Uncategorized",
+              "confidence": 0.7569,
+              "rail": "UNKNOWN"
+            },
+            {
+              "description": "EMI Goibibo",
+              "normalized_merchant": "emi goibibo",
+              "true_category": "Transportation",
+              "predicted_category": "Uncategorized",
+              "confidence": 0.7054,
+              "rail": "UNKNOWN"
+            },
+            {
+              "description": "[debit] PYPL *RITE AID",
+              "normalized_merchant": "pypl rite aid",
+              "true_category": "Shopping",
+              "predicted_category": "Health & Fitness",
+              "confidence": 0.9412,
+              "rail": "UNKNOWN"
+            },
+            {
+              "description": "[debit] WALGREENS #4779",
+              "normalized_merchant": "walgreens",
+              "true_category": "Shopping",
+              "predicted_category": "Health & Fitness",
+              "confidence": 0.9317,
+              "rail": "UNKNOWN"
+            },
+            {
+              "description": "[debit] GOODWILL #58775",
+              "normalized_merchant": "goodwill",
+              "true_category": "Shopping",
+              "predicted_category": "Groceries",
+              "confidence": 0.7645,
+              "rail": "UNKNOWN"
+            }
+          ]
+        },
+        "threshold_85": {
+          "threshold": 0.85,
+          "total_predictions": 14310,
+          "error_count": 5,
+          "error_rate": 0.0003,
+          "sample_errors": [
+            {
+              "description": "[debit] PYPL *RITE AID",
+              "normalized_merchant": "pypl rite aid",
+              "true_category": "Shopping",
+              "predicted_category": "Health & Fitness",
+              "confidence": 0.9412,
+              "rail": "UNKNOWN"
+            },
+            {
+              "description": "[debit] WALGREENS #4779",
+              "normalized_merchant": "walgreens",
+              "true_category": "Shopping",
+              "predicted_category": "Health & Fitness",
+              "confidence": 0.9317,
+              "rail": "UNKNOWN"
+            },
+            {
+              "description": "[debit] RITE AID 40147",
+              "normalized_merchant": "rite aid",
+              "true_category": "Shopping",
+              "predicted_category": "Health & Fitness",
+              "confidence": 0.9274,
+              "rail": "UNKNOWN"
+            },
+            {
+              "description": "[debit] WALGREENS #51862",
+              "normalized_merchant": "walgreens",
+              "true_category": "Shopping",
+              "predicted_category": "Health & Fitness",
+              "confidence": 0.9313,
+              "rail": "UNKNOWN"
+            },
+            {
+              "description": "[debit] WALGREENS #5389 BOSTON",
+              "normalized_merchant": "walgreens boston",
+              "true_category": "Shopping",
+              "predicted_category": "Health & Fitness",
+              "confidence": 0.9329,
+              "rail": "UNKNOWN"
+            }
+          ]
+        },
+        "threshold_95": {
+          "threshold": 0.95,
+          "total_predictions": 8345,
+          "error_count": 0,
+          "error_rate": 0.0,
+          "sample_errors": []
+        }
+      },
+      "top_confusion_pairs": [
+        {
+          "true_category": "Shopping",
+          "predicted_category": "Health & Fitness",
+          "error_count": 5
+        },
+        {
+          "true_category": "Transportation",
+          "predicted_category": "Uncategorized",
+          "error_count": 2
+        },
+        {
+          "true_category": "Health & Fitness",
+          "predicted_category": "Uncategorized",
+          "error_count": 1
+        },
+        {
+          "true_category": "Uncategorized",
+          "predicted_category": "Health & Fitness",
+          "error_count": 1
+        },
+        {
+          "true_category": "Uncategorized",
+          "predicted_category": "Shopping",
+          "error_count": 1
+        },
+        {
+          "true_category": "Lifestyle & Entertainment",
+          "predicted_category": "Housing",
+          "error_count": 1
+        },
+        {
+          "true_category": "Health & Fitness",
+          "predicted_category": "Shopping",
+          "error_count": 1
+        },
+        {
+          "true_category": "Shopping",
+          "predicted_category": "Groceries",
+          "error_count": 1
+        }
+      ]
+    },
+    "independent_benchmark": {
+      "benchmark_file": "D:\\FINORA_DATA\\evaluation\\finora_independent_eval_v1.parquet",
+      "total_records": 1369,
+      "v2_accuracy": 0.4836,
+      "v2_macro_f1": 0.4724,
+      "v2_weighted_f1": 0.4695,
+      "v1_accuracy": 0.4449,
+      "v1_macro_f1": 0.4333,
+      "deterministic_baseline_macro_f1": 0.178,
+      "merchant_intel_baseline_macro_f1": 0.3499,
+      "per_category": {
+        "Agriculture": {
+          "precision": 0.3502,
+          "recall": 0.9677,
+          "f1": 0.5143,
+          "support": 93
+        },
+        "Education": {
+          "precision": 0.8378,
+          "recall": 0.3523,
+          "f1": 0.496,
+          "support": 88
+        },
+        "Financial Services": {
+          "precision": 0.2623,
+          "recall": 0.1455,
+          "f1": 0.1871,
+          "support": 110
+        },
+        "Food & Dining": {
+          "precision": 0.5739,
+          "recall": 0.55,
+          "f1": 0.5617,
+          "support": 120
+        },
+        "Groceries": {
+          "precision": 0.5728,
+          "recall": 0.4917,
+          "f1": 0.5291,
+          "support": 120
+        },
+        "Health & Fitness": {
+          "precision": 0.4912,
+          "recall": 0.6087,
+          "f1": 0.5437,
+          "support": 92
+        },
+        "Housing": {
+          "precision": 0.4872,
+          "recall": 0.2235,
+          "f1": 0.3065,
+          "support": 85
+        },
+        "Income": {
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1": 0.9677,
+          "support": 80
+        },
+        "Lifestyle & Entertainment": {
+          "precision": 1.0,
+          "recall": 0.15,
+          "f1": 0.2609,
+          "support": 80
+        },
+        "Shopping": {
+          "precision": 0.2895,
+          "recall": 0.0982,
+          "f1": 0.1467,
+          "support": 112
+        },
+        "Software & Subscriptions": {
+          "precision": 0.9333,
+          "recall": 0.5773,
+          "f1": 0.7134,
+          "support": 97
+        },
+        "Transportation": {
+          "precision": 0.5648,
+          "recall": 0.5495,
+          "f1": 0.5571,
+          "support": 111
+        },
+        "Uncategorized": {
+          "precision": 0.1105,
+          "recall": 0.2353,
+          "f1": 0.1504,
+          "support": 85
+        },
+        "Utilities": {
+          "precision": 0.5325,
+          "recall": 0.9375,
+          "f1": 0.6792,
+          "support": 96
+        }
+      }
+    }
+  },
+  "all_experiments": {
+    "V2-A_Narration_Baseline": {
+      "id": "V2-A",
+      "name": "V2-A \u2014 Narration Baseline",
+      "description": "Raw/cleaned narration with word and character n-gram TF-IDF.",
+      "features_used": [
+        "description"
+      ],
+      "fit_time_seconds": 32.52,
+      "validation": {
+        "split": "validation",
+        "sample_count": 14773,
+        "accuracy": 0.9991,
+        "precision_macro": 0.9971,
+        "recall_macro": 0.9984,
+        "f1_macro": 0.9977,
+        "f1_weighted": 0.9991,
+        "mean_confidence": 0.9254,
+        "median_confidence": 0.942,
+        "inference_latency_ms": 0.8417,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 396
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 470
+          },
+          "Financial Services": {
+            "precision": 0.9991,
+            "recall": 0.9995,
+            "f1": 0.9993,
+            "support": 2107
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 0.9991,
+            "f1": 0.9995,
+            "support": 1057
+          },
+          "Groceries": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 841
+          },
+          "Health & Fitness": {
+            "precision": 0.997,
+            "recall": 1.0,
+            "f1": 0.9985,
+            "support": 1999
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 860
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 0.9993,
+            "f1": 0.9996,
+            "support": 2807
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 722
+          },
+          "Shopping": {
+            "precision": 0.9988,
+            "recall": 0.9917,
+            "f1": 0.9952,
+            "support": 845
+          },
+          "Software & Subscriptions": {
+            "precision": 0.9985,
+            "recall": 1.0,
+            "f1": 0.9993,
+            "support": 675
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9989,
+            "f1": 0.9995,
+            "support": 922
+          },
+          "Uncategorized": {
+            "precision": 0.9667,
+            "recall": 0.9886,
+            "f1": 0.9775,
+            "support": 88
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 984
+          }
+        },
+        "confusion_matrix": [
+          [
+            396,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            470,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2106,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1056,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            841,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1999,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            860,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2805,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            722,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            838,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            675,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            921,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            87,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            984
+          ]
+        ]
+      },
+      "regular_test": {
+        "split": "regular_test",
+        "sample_count": 15425,
+        "accuracy": 0.999,
+        "precision_macro": 0.992,
+        "recall_macro": 0.995,
+        "f1_macro": 0.9934,
+        "f1_weighted": 0.999,
+        "mean_confidence": 0.9223,
+        "median_confidence": 0.9415,
+        "inference_latency_ms": 0.7587,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 630
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 443
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2424
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 0.999,
+            "f1": 0.9995,
+            "support": 986
+          },
+          "Groceries": {
+            "precision": 0.9971,
+            "recall": 1.0,
+            "f1": 0.9985,
+            "support": 1014
+          },
+          "Health & Fitness": {
+            "precision": 0.9963,
+            "recall": 0.9995,
+            "f1": 0.9979,
+            "support": 1876
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 794
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3016
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9986,
+            "f1": 0.9993,
+            "support": 719
+          },
+          "Shopping": {
+            "precision": 0.9975,
+            "recall": 0.9914,
+            "f1": 0.9944,
+            "support": 811
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 0.9966,
+            "f1": 0.9983,
+            "support": 584
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9984,
+            "f1": 0.9992,
+            "support": 1252
+          },
+          "Uncategorized": {
+            "precision": 0.8974,
+            "recall": 0.9459,
+            "f1": 0.9211,
+            "support": 37
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 839
+          }
+        },
+        "confusion_matrix": [
+          [
+            630,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            443,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2424,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            985,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1014,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            794,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            718,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            5,
+            0,
+            0,
+            0,
+            804,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            582,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1250,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            35,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            839
+          ]
+        ]
+      },
+      "zero_shot_test": {
+        "split": "zero_shot_test",
+        "sample_count": 5742,
+        "accuracy": 0.9981,
+        "precision_macro": 0.9906,
+        "recall_macro": 0.993,
+        "f1_macro": 0.9917,
+        "f1_weighted": 0.9981,
+        "mean_confidence": 0.9069,
+        "median_confidence": 0.9383,
+        "inference_latency_ms": 1.7259,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 453
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 243
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 496
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 0.9982,
+            "f1": 0.9991,
+            "support": 557
+          },
+          "Groceries": {
+            "precision": 0.997,
+            "recall": 1.0,
+            "f1": 0.9985,
+            "support": 673
+          },
+          "Health & Fitness": {
+            "precision": 0.9968,
+            "recall": 0.9989,
+            "f1": 0.9978,
+            "support": 929
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 65
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 717
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9925,
+            "f1": 0.9962,
+            "support": 133
+          },
+          "Shopping": {
+            "precision": 0.9885,
+            "recall": 0.9885,
+            "f1": 0.9885,
+            "support": 174
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 0.9869,
+            "f1": 0.9934,
+            "support": 153
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.997,
+            "f1": 0.9985,
+            "support": 664
+          },
+          "Uncategorized": {
+            "precision": 0.8857,
+            "recall": 0.9394,
+            "f1": 0.9118,
+            "support": 33
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 452
+          }
+        },
+        "confusion_matrix": [
+          [
+            453,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            243,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            556,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            673,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            928,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            717,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            132,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            172,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            151,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            662,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            31,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            452
+          ]
+        ]
+      }
+    },
+    "V2-B_Narration_PaymentRail": {
+      "id": "V2-B",
+      "name": "V2-B \u2014 Narration + Payment Rail",
+      "description": "Narration text + one-hot encoded payment rail context.",
+      "features_used": [
+        "description",
+        "detected_payment_rail"
+      ],
+      "fit_time_seconds": 29.39,
+      "validation": {
+        "split": "validation",
+        "sample_count": 14773,
+        "accuracy": 0.9991,
+        "precision_macro": 0.997,
+        "recall_macro": 0.9976,
+        "f1_macro": 0.9973,
+        "f1_weighted": 0.9991,
+        "mean_confidence": 0.9231,
+        "median_confidence": 0.9407,
+        "inference_latency_ms": 0.309,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 396
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 470
+          },
+          "Financial Services": {
+            "precision": 0.9991,
+            "recall": 0.9995,
+            "f1": 0.9993,
+            "support": 2107
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 0.9991,
+            "f1": 0.9995,
+            "support": 1057
+          },
+          "Groceries": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 841
+          },
+          "Health & Fitness": {
+            "precision": 0.997,
+            "recall": 1.0,
+            "f1": 0.9985,
+            "support": 1999
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 860
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 0.9993,
+            "f1": 0.9996,
+            "support": 2807
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 722
+          },
+          "Shopping": {
+            "precision": 0.9988,
+            "recall": 0.9917,
+            "f1": 0.9952,
+            "support": 845
+          },
+          "Software & Subscriptions": {
+            "precision": 0.997,
+            "recall": 1.0,
+            "f1": 0.9985,
+            "support": 675
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9989,
+            "f1": 0.9995,
+            "support": 922
+          },
+          "Uncategorized": {
+            "precision": 0.9663,
+            "recall": 0.9773,
+            "f1": 0.9718,
+            "support": 88
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 984
+          }
+        },
+        "confusion_matrix": [
+          [
+            396,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            470,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2106,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1056,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            841,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1999,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            860,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2805,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            722,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            838,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            675,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            921,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            86,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            984
+          ]
+        ]
+      },
+      "regular_test": {
+        "split": "regular_test",
+        "sample_count": 15425,
+        "accuracy": 0.999,
+        "precision_macro": 0.9922,
+        "recall_macro": 0.9969,
+        "f1_macro": 0.9945,
+        "f1_weighted": 0.999,
+        "mean_confidence": 0.92,
+        "median_confidence": 0.9401,
+        "inference_latency_ms": 0.3037,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 630
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 443
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2424
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 0.999,
+            "f1": 0.9995,
+            "support": 986
+          },
+          "Groceries": {
+            "precision": 0.998,
+            "recall": 1.0,
+            "f1": 0.999,
+            "support": 1014
+          },
+          "Health & Fitness": {
+            "precision": 0.9968,
+            "recall": 0.9995,
+            "f1": 0.9981,
+            "support": 1876
+          },
+          "Housing": {
+            "precision": 0.9987,
+            "recall": 1.0,
+            "f1": 0.9994,
+            "support": 794
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3016
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9986,
+            "f1": 0.9993,
+            "support": 719
+          },
+          "Shopping": {
+            "precision": 0.9975,
+            "recall": 0.9914,
+            "f1": 0.9944,
+            "support": 811
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 0.9966,
+            "f1": 0.9983,
+            "support": 584
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9984,
+            "f1": 0.9992,
+            "support": 1252
+          },
+          "Uncategorized": {
+            "precision": 0.9,
+            "recall": 0.973,
+            "f1": 0.9351,
+            "support": 37
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 839
+          }
+        },
+        "confusion_matrix": [
+          [
+            630,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            443,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2424,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            985,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1014,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            794,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            718,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            5,
+            0,
+            0,
+            0,
+            804,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            582,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1250,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            839
+          ]
+        ]
+      },
+      "zero_shot_test": {
+        "split": "zero_shot_test",
+        "sample_count": 5742,
+        "accuracy": 0.9983,
+        "precision_macro": 0.9899,
+        "recall_macro": 0.9951,
+        "f1_macro": 0.9924,
+        "f1_weighted": 0.9983,
+        "mean_confidence": 0.9043,
+        "median_confidence": 0.9354,
+        "inference_latency_ms": 0.3786,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 453
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 243
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 496
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 0.9982,
+            "f1": 0.9991,
+            "support": 557
+          },
+          "Groceries": {
+            "precision": 0.9985,
+            "recall": 1.0,
+            "f1": 0.9993,
+            "support": 673
+          },
+          "Health & Fitness": {
+            "precision": 0.9978,
+            "recall": 0.9989,
+            "f1": 0.9984,
+            "support": 929
+          },
+          "Housing": {
+            "precision": 0.9848,
+            "recall": 1.0,
+            "f1": 0.9924,
+            "support": 65
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 717
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9925,
+            "f1": 0.9962,
+            "support": 133
+          },
+          "Shopping": {
+            "precision": 0.9885,
+            "recall": 0.9885,
+            "f1": 0.9885,
+            "support": 174
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 0.9869,
+            "f1": 0.9934,
+            "support": 153
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.997,
+            "f1": 0.9985,
+            "support": 664
+          },
+          "Uncategorized": {
+            "precision": 0.8889,
+            "recall": 0.9697,
+            "f1": 0.9275,
+            "support": 33
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 452
+          }
+        },
+        "confusion_matrix": [
+          [
+            453,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            243,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            556,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            673,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            928,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            717,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            132,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            172,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            151,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            662,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            452
+          ]
+        ]
+      }
+    },
+    "V2-C_Narration_NormalizedMerchant": {
+      "id": "V2-C",
+      "name": "V2-C \u2014 Narration + Normalized Merchant",
+      "description": "Narration text + normalized merchant text dual channel.",
+      "features_used": [
+        "description",
+        "normalized_merchant"
+      ],
+      "fit_time_seconds": 31.93,
+      "validation": {
+        "split": "validation",
+        "sample_count": 14773,
+        "accuracy": 0.9991,
+        "precision_macro": 0.9976,
+        "recall_macro": 0.996,
+        "f1_macro": 0.9968,
+        "f1_weighted": 0.9991,
+        "mean_confidence": 0.9291,
+        "median_confidence": 0.9448,
+        "inference_latency_ms": 0.3809,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 396
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 470
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 0.9995,
+            "f1": 0.9998,
+            "support": 2107
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1057
+          },
+          "Groceries": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 841
+          },
+          "Health & Fitness": {
+            "precision": 0.997,
+            "recall": 1.0,
+            "f1": 0.9985,
+            "support": 1999
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 860
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2807
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9986,
+            "f1": 0.9993,
+            "support": 722
+          },
+          "Shopping": {
+            "precision": 0.9988,
+            "recall": 0.9929,
+            "f1": 0.9958,
+            "support": 845
+          },
+          "Software & Subscriptions": {
+            "precision": 0.9941,
+            "recall": 1.0,
+            "f1": 0.997,
+            "support": 675
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9989,
+            "f1": 0.9995,
+            "support": 922
+          },
+          "Uncategorized": {
+            "precision": 0.9767,
+            "recall": 0.9545,
+            "f1": 0.9655,
+            "support": 88
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 984
+          }
+        },
+        "confusion_matrix": [
+          [
+            396,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            470,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2106,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1057,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            841,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1999,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            860,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2807,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            721,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            839,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            675,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            921,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3,
+            0,
+            84,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            984
+          ]
+        ]
+      },
+      "regular_test": {
+        "split": "regular_test",
+        "sample_count": 15425,
+        "accuracy": 0.9992,
+        "precision_macro": 0.9922,
+        "recall_macro": 0.9953,
+        "f1_macro": 0.9937,
+        "f1_weighted": 0.9992,
+        "mean_confidence": 0.926,
+        "median_confidence": 0.9442,
+        "inference_latency_ms": 0.3443,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 630
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 443
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2424
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 986
+          },
+          "Groceries": {
+            "precision": 0.999,
+            "recall": 1.0,
+            "f1": 0.9995,
+            "support": 1014
+          },
+          "Health & Fitness": {
+            "precision": 0.9968,
+            "recall": 0.9989,
+            "f1": 0.9979,
+            "support": 1876
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 794
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3016
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9986,
+            "f1": 0.9993,
+            "support": 719
+          },
+          "Shopping": {
+            "precision": 0.9975,
+            "recall": 0.9926,
+            "f1": 0.9951,
+            "support": 811
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 584
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9984,
+            "f1": 0.9992,
+            "support": 1252
+          },
+          "Uncategorized": {
+            "precision": 0.8974,
+            "recall": 0.9459,
+            "f1": 0.9211,
+            "support": 37
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 839
+          }
+        },
+        "confusion_matrix": [
+          [
+            630,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            443,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2424,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            986,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1014,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1874,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            794,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            718,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            5,
+            0,
+            0,
+            0,
+            805,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            584,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1250,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            35,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            839
+          ]
+        ]
+      },
+      "zero_shot_test": {
+        "split": "zero_shot_test",
+        "sample_count": 5742,
+        "accuracy": 0.9988,
+        "precision_macro": 0.9918,
+        "recall_macro": 0.9962,
+        "f1_macro": 0.9939,
+        "f1_weighted": 0.9988,
+        "mean_confidence": 0.912,
+        "median_confidence": 0.9416,
+        "inference_latency_ms": 0.47,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 453
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 243
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 496
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 557
+          },
+          "Groceries": {
+            "precision": 0.9985,
+            "recall": 1.0,
+            "f1": 0.9993,
+            "support": 673
+          },
+          "Health & Fitness": {
+            "precision": 0.9978,
+            "recall": 0.9989,
+            "f1": 0.9984,
+            "support": 929
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 65
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 717
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9925,
+            "f1": 0.9962,
+            "support": 133
+          },
+          "Shopping": {
+            "precision": 1.0,
+            "recall": 0.9885,
+            "f1": 0.9942,
+            "support": 174
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 153
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.997,
+            "f1": 0.9985,
+            "support": 664
+          },
+          "Uncategorized": {
+            "precision": 0.8889,
+            "recall": 0.9697,
+            "f1": 0.9275,
+            "support": 33
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 452
+          }
+        },
+        "confusion_matrix": [
+          [
+            453,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            243,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            557,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            673,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            928,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            717,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            132,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            172,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            153,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            662,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            452
+          ]
+        ]
+      }
+    },
+    "V2-D_MultiChannel": {
+      "id": "V2-D",
+      "name": "V2-D \u2014 Multi-Channel Model",
+      "description": "Separate channels for Narration, Normalized Merchant, Payment Rail, and Direction.",
+      "features_used": [
+        "description",
+        "normalized_merchant",
+        "detected_payment_rail",
+        "transaction_direction"
+      ],
+      "fit_time_seconds": 34.4,
+      "validation": {
+        "split": "validation",
+        "sample_count": 14773,
+        "accuracy": 0.9993,
+        "precision_macro": 0.9978,
+        "recall_macro": 0.9977,
+        "f1_macro": 0.9978,
+        "f1_weighted": 0.9993,
+        "mean_confidence": 0.9392,
+        "median_confidence": 0.953,
+        "inference_latency_ms": 0.464,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 396
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 470
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 0.9995,
+            "f1": 0.9998,
+            "support": 2107
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1057
+          },
+          "Groceries": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 841
+          },
+          "Health & Fitness": {
+            "precision": 0.997,
+            "recall": 1.0,
+            "f1": 0.9985,
+            "support": 1999
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 860
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2807
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9986,
+            "f1": 0.9993,
+            "support": 722
+          },
+          "Shopping": {
+            "precision": 1.0,
+            "recall": 0.9929,
+            "f1": 0.9964,
+            "support": 845
+          },
+          "Software & Subscriptions": {
+            "precision": 0.9956,
+            "recall": 1.0,
+            "f1": 0.9978,
+            "support": 675
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9989,
+            "f1": 0.9995,
+            "support": 922
+          },
+          "Uncategorized": {
+            "precision": 0.9773,
+            "recall": 0.9773,
+            "f1": 0.9773,
+            "support": 88
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 984
+          }
+        },
+        "confusion_matrix": [
+          [
+            396,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            470,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2106,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1057,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            841,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1999,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            860,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2807,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            721,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            839,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            675,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            921,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            86,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            984
+          ]
+        ]
+      },
+      "regular_test": {
+        "split": "regular_test",
+        "sample_count": 15425,
+        "accuracy": 0.9992,
+        "precision_macro": 0.9938,
+        "recall_macro": 0.9953,
+        "f1_macro": 0.9945,
+        "f1_weighted": 0.9992,
+        "mean_confidence": 0.9369,
+        "median_confidence": 0.9524,
+        "inference_latency_ms": 0.4734,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 630
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 443
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2424
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 986
+          },
+          "Groceries": {
+            "precision": 0.999,
+            "recall": 1.0,
+            "f1": 0.9995,
+            "support": 1014
+          },
+          "Health & Fitness": {
+            "precision": 0.9968,
+            "recall": 0.9989,
+            "f1": 0.9979,
+            "support": 1876
+          },
+          "Housing": {
+            "precision": 0.9987,
+            "recall": 1.0,
+            "f1": 0.9994,
+            "support": 794
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3016
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9986,
+            "f1": 0.9993,
+            "support": 719
+          },
+          "Shopping": {
+            "precision": 0.9975,
+            "recall": 0.9926,
+            "f1": 0.9951,
+            "support": 811
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 584
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9984,
+            "f1": 0.9992,
+            "support": 1252
+          },
+          "Uncategorized": {
+            "precision": 0.9211,
+            "recall": 0.9459,
+            "f1": 0.9333,
+            "support": 37
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 839
+          }
+        },
+        "confusion_matrix": [
+          [
+            630,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            443,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2424,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            986,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1014,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1874,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            794,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            718,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            5,
+            0,
+            0,
+            0,
+            805,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            584,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1250,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            35,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            839
+          ]
+        ]
+      },
+      "zero_shot_test": {
+        "split": "zero_shot_test",
+        "sample_count": 5742,
+        "accuracy": 0.9988,
+        "precision_macro": 0.9925,
+        "recall_macro": 0.9962,
+        "f1_macro": 0.9943,
+        "f1_weighted": 0.9988,
+        "mean_confidence": 0.9236,
+        "median_confidence": 0.9486,
+        "inference_latency_ms": 0.4567,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 453
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 243
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 496
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 557
+          },
+          "Groceries": {
+            "precision": 0.9985,
+            "recall": 1.0,
+            "f1": 0.9993,
+            "support": 673
+          },
+          "Health & Fitness": {
+            "precision": 0.9978,
+            "recall": 0.9989,
+            "f1": 0.9984,
+            "support": 929
+          },
+          "Housing": {
+            "precision": 0.9848,
+            "recall": 1.0,
+            "f1": 0.9924,
+            "support": 65
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 717
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9925,
+            "f1": 0.9962,
+            "support": 133
+          },
+          "Shopping": {
+            "precision": 1.0,
+            "recall": 0.9885,
+            "f1": 0.9942,
+            "support": 174
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 153
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.997,
+            "f1": 0.9985,
+            "support": 664
+          },
+          "Uncategorized": {
+            "precision": 0.9143,
+            "recall": 0.9697,
+            "f1": 0.9412,
+            "support": 33
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 452
+          }
+        },
+        "confusion_matrix": [
+          [
+            453,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            243,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            557,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            673,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            928,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            717,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            132,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            172,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            153,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            662,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            452
+          ]
+        ]
+      }
+    },
+    "V2-E_MultiChannel_Metadata": {
+      "id": "V2-E",
+      "name": "V2-E \u2014 Multi-Channel + Merchant Resolution Metadata",
+      "description": "Multi-channel model with merchant resolution method, confidence tier, and known status.",
+      "features_used": [
+        "description",
+        "normalized_merchant",
+        "detected_payment_rail",
+        "transaction_direction",
+        "is_known_merchant",
+        "merchant_resolution_method",
+        "merchant_confidence_tier",
+        "merchant_confidence"
+      ],
+      "fit_time_seconds": 43.82,
+      "validation": {
+        "split": "validation",
+        "sample_count": 14773,
+        "accuracy": 0.9993,
+        "precision_macro": 0.9978,
+        "recall_macro": 0.9977,
+        "f1_macro": 0.9978,
+        "f1_weighted": 0.9993,
+        "mean_confidence": 0.9398,
+        "median_confidence": 0.9535,
+        "inference_latency_ms": 0.2507,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 396
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 470
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 0.9995,
+            "f1": 0.9998,
+            "support": 2107
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1057
+          },
+          "Groceries": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 841
+          },
+          "Health & Fitness": {
+            "precision": 0.997,
+            "recall": 1.0,
+            "f1": 0.9985,
+            "support": 1999
+          },
+          "Housing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 860
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2807
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9986,
+            "f1": 0.9993,
+            "support": 722
+          },
+          "Shopping": {
+            "precision": 1.0,
+            "recall": 0.9929,
+            "f1": 0.9964,
+            "support": 845
+          },
+          "Software & Subscriptions": {
+            "precision": 0.9956,
+            "recall": 1.0,
+            "f1": 0.9978,
+            "support": 675
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9989,
+            "f1": 0.9995,
+            "support": 922
+          },
+          "Uncategorized": {
+            "precision": 0.9773,
+            "recall": 0.9773,
+            "f1": 0.9773,
+            "support": 88
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 984
+          }
+        },
+        "confusion_matrix": [
+          [
+            396,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            470,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2106,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1057,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            841,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1999,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            860,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2807,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            721,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            839,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            675,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            921,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            86,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            984
+          ]
+        ]
+      },
+      "regular_test": {
+        "split": "regular_test",
+        "sample_count": 15425,
+        "accuracy": 0.9992,
+        "precision_macro": 0.9938,
+        "recall_macro": 0.9953,
+        "f1_macro": 0.9945,
+        "f1_weighted": 0.9992,
+        "mean_confidence": 0.9378,
+        "median_confidence": 0.9534,
+        "inference_latency_ms": 0.3511,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 630
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 443
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2424
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 986
+          },
+          "Groceries": {
+            "precision": 0.999,
+            "recall": 1.0,
+            "f1": 0.9995,
+            "support": 1014
+          },
+          "Health & Fitness": {
+            "precision": 0.9968,
+            "recall": 0.9995,
+            "f1": 0.9981,
+            "support": 1876
+          },
+          "Housing": {
+            "precision": 0.9987,
+            "recall": 1.0,
+            "f1": 0.9994,
+            "support": 794
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3016
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9986,
+            "f1": 0.9993,
+            "support": 719
+          },
+          "Shopping": {
+            "precision": 0.9975,
+            "recall": 0.9926,
+            "f1": 0.9951,
+            "support": 811
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 584
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9976,
+            "f1": 0.9988,
+            "support": 1252
+          },
+          "Uncategorized": {
+            "precision": 0.9211,
+            "recall": 0.9459,
+            "f1": 0.9333,
+            "support": 37
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 839
+          }
+        },
+        "confusion_matrix": [
+          [
+            630,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            443,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2424,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            986,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1014,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1875,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            794,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            718,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            5,
+            0,
+            0,
+            0,
+            805,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            584,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1249,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            35,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            839
+          ]
+        ]
+      },
+      "zero_shot_test": {
+        "split": "zero_shot_test",
+        "sample_count": 5742,
+        "accuracy": 0.9988,
+        "precision_macro": 0.9925,
+        "recall_macro": 0.9962,
+        "f1_macro": 0.9943,
+        "f1_weighted": 0.9988,
+        "mean_confidence": 0.9235,
+        "median_confidence": 0.9481,
+        "inference_latency_ms": 0.4422,
+        "per_category": {
+          "Agriculture": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 453
+          },
+          "Education": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 243
+          },
+          "Financial Services": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 496
+          },
+          "Food & Dining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 557
+          },
+          "Groceries": {
+            "precision": 0.9985,
+            "recall": 1.0,
+            "f1": 0.9993,
+            "support": 673
+          },
+          "Health & Fitness": {
+            "precision": 0.9979,
+            "recall": 1.0,
+            "f1": 0.9989,
+            "support": 929
+          },
+          "Housing": {
+            "precision": 0.9848,
+            "recall": 1.0,
+            "f1": 0.9924,
+            "support": 65
+          },
+          "Income": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 717
+          },
+          "Lifestyle & Entertainment": {
+            "precision": 1.0,
+            "recall": 0.9925,
+            "f1": 0.9962,
+            "support": 133
+          },
+          "Shopping": {
+            "precision": 1.0,
+            "recall": 0.9885,
+            "f1": 0.9942,
+            "support": 174
+          },
+          "Software & Subscriptions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 153
+          },
+          "Transportation": {
+            "precision": 1.0,
+            "recall": 0.9955,
+            "f1": 0.9977,
+            "support": 664
+          },
+          "Uncategorized": {
+            "precision": 0.9143,
+            "recall": 0.9697,
+            "f1": 0.9412,
+            "support": 33
+          },
+          "Utilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 452
+          }
+        },
+        "confusion_matrix": [
+          [
+            453,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            243,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            557,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            673,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            929,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            717,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            132,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            172,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            153,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            661,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            452
+          ]
+        ]
+      }
+    }
+  }
+}

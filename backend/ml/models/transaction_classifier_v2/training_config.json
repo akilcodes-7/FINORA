@@ -1,0 +1,30 @@
+{
+  "selected_model": "V2-D_MultiChannel",
+  "architecture": "V2-D \u2014 Multi-Channel Model",
+  "features_used": [
+    "description",
+    "normalized_merchant",
+    "detected_payment_rail",
+    "transaction_direction"
+  ],
+  "seed": 42,
+  "max_features_word": 25000,
+  "max_features_char": 35000,
+  "classifier": "CalibratedClassifierCV(LinearSVC(class_weight='balanced'), cv=3)",
+  "classes": [
+    "Agriculture",
+    "Education",
+    "Financial Services",
+    "Food & Dining",
+    "Groceries",
+    "Health & Fitness",
+    "Housing",
+    "Income",
+    "Lifestyle & Entertainment",
+    "Shopping",
+    "Software & Subscriptions",
+    "Transportation",
+    "Uncategorized",
+    "Utilities"
+  ]
+}
