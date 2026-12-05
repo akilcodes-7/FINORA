@@ -1,9 +1,27 @@
-# FINORA Documentation & Technical Reports
+# FINORA Documentation
 
-This directory organizes FINORA's architecture audits, phase implementation reports, evaluation reports, and UI redesign documentation.
+Welcome to the FINORA documentation hub. Every guide here is grounded in the actual implementation under `backend/` and `frontend/`.
 
-## Phase & Architecture Reports (`docs/reports/`)
+---
 
+## Getting Started
+- [Installation, Configuration & Running Locally](getting-started/installation.md)
+
+## Architecture
+- [System Overview & Request Flow](architecture/system-overview.md)
+- [Database Design & Migrations](architecture/database-design.md)
+
+## Features & Modules
+- [Platform Modules Guide](features/platform-modules.md) — Dashboard, Transactions, Analytics, Budgets & Safe-to-Spend, Recurring Payments, Goals & Simulator, and ORION/ARIA Assistant
+
+## API & Machine Learning
+- [API Reference](api/api-reference.md) — Verified FastAPI `/api/*` and `/api/v1/*` endpoints
+- [Transaction Intelligence, Datasets & ML Pipeline](machine-learning/intelligence-pipeline.md)
+
+## Development & Verification
+- [Testing, Migrations & Troubleshooting](development/testing-and-migrations.md)
+
+## Historical Phase & Audit Reports (`docs/reports/`)
 - [Complete Product Audit](reports/FINORA_COMPLETE_PRODUCT_AUDIT.md)
 - [Intelligence Orchestrator Architecture](reports/FINORA_INTELLIGENCE_ORCHESTRATOR_ARCHITECTURE.md)
 - [Phase 1 Implementation Report](reports/FINORA_PHASE1_IMPLEMENTATION_REPORT.md)
@@ -19,10 +37,8 @@ This directory organizes FINORA's architecture audits, phase implementation repo
 - [Interactive Visualization Report](reports/FINORA_INTERACTIVE_VISUALIZATION_REPORT.md)
 - [GitHub Release Report](reports/FINORA_GITHUB_RELEASE_REPORT.md)
 
-## Backend & ML Documentation
-
+## Additional Backend References
 - [Backend README](../backend/README.md)
-- [Backend API Reference](../backend/docs/API_REFERENCE.md)
 - [Backend AI Architecture](../backend/docs/AI_ARCHITECTURE.md)
 - [ML Dataset Audit](../backend/ml/FINORA_DATASET_AUDIT.md)
 - [ML Audit](../backend/ml/FINORA_ML_AUDIT.md)
