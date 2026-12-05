@@ -98,6 +98,9 @@ FINORA/
 │   ├── eslint.config.mjs
 │   ├── next.config.ts
 │   └── package.json
+├── docs/
+│   ├── README.md             # Index of architecture, ML, and phase reports
+│   └── reports/              # Phase 1-4, evaluation, and UI redesign reports
 ├── .github/workflows/ci.yml  # GitHub Actions CI (frontend lint/build + backend pytest)
 ├── .env.example
 ├── CONTRIBUTING.md
@@ -193,6 +196,12 @@ AI_ENABLED=false pytest tests --ignore=tests/test_postgresql_live.py -v
 
 ---
 
-## 14. License & Acknowledgements
+## 14. Documentation & Technical Reports
+
+See [docs/README.md](docs/README.md) for the complete index of architecture audits, Phase 1–4 implementation reports, ML evaluation reports, and UI redesign documentation under `docs/reports/`.
+
+---
+
+## 15. License & Acknowledgements
 
 Original FINORA source code is licensed under the [MIT License](LICENSE). See [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party library, font, icon, and dataset attributions.
