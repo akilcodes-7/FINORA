@@ -64,17 +64,25 @@ flowchart LR
 
 ## 7. Screenshots
 
-Captured from a live local FINORA session (`http://localhost:3000` + `http://127.0.0.1:8000`) using a freshly registered local account:
+> *These screenshots were captured from a live local FINORA demonstration account populated with synthetic financial transactions. They demonstrate application functionality and do not contain real customer financial information.*
 
-### Financial Command Centre (Light & Dark Themes)
-![Financial Command Centre — Light](docs/screenshots/financial-command-centre-light.png)
-![Financial Command Centre — Dark](docs/screenshots/financial-command-centre-dark.png)
+### Financial Command Centre
+- **Light Theme:**
+  ![Financial Command Centre — Light](docs/screenshots/financial-command-centre-light.png)
+- **Dark Theme:**
+  ![Financial Command Centre — Dark](docs/screenshots/financial-command-centre-dark.png)
 
-### Transactions & Review Center
-![Transactions & Review Center](docs/screenshots/transactions-review-center.png)
+### Transaction Intelligence
+- **Transactions & Review Center:**
+  ![Transactions & Review Center](docs/screenshots/transactions-review-center.png)
 
-### Smart Budgets & Safe-to-Spend
-![Smart Budgets & Safe-to-Spend](docs/screenshots/smart-budgets-safe-to-spend.png)
+### Financial Planning
+- **Smart Budgets & Safe-to-Spend:**
+  ![Smart Budgets & Safe-to-Spend](docs/screenshots/smart-budgets-safe-to-spend.png)
+
+### AI Financial Assistant
+- **ORION Financial Assistant:**
+  ![ORION Financial Assistant](docs/screenshots/orion-financial-assistant.png)
 
 ---
 
