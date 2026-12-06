@@ -64,13 +64,17 @@ flowchart LR
 
 ## 7. Screenshots
 
-> *Live browser screenshots are intentionally omitted until captured from a clean local preview session. See [docs/reports/FINORA_INTERACTIVE_VISUALIZATION_REPORT.md](docs/reports/FINORA_INTERACTIVE_VISUALIZATION_REPORT.md) for current preview status.*
+Captured from a live local FINORA session (`http://localhost:3000` + `http://127.0.0.1:8000`) using a freshly registered local account:
 
-| View | Status |
-| --- | --- |
-| **Financial Command Centre (Light / Dark)** | *Screenshot pending local browser capture* |
-| **Transactions & Review Center** | *Screenshot pending local browser capture* |
-| **Smart Budgets & Safe-to-Spend** | *Screenshot pending local browser capture* |
+### Financial Command Centre (Light & Dark Themes)
+![Financial Command Centre — Light](docs/screenshots/financial-command-centre-light.png)
+![Financial Command Centre — Dark](docs/screenshots/financial-command-centre-dark.png)
+
+### Transactions & Review Center
+![Transactions & Review Center](docs/screenshots/transactions-review-center.png)
+
+### Smart Budgets & Safe-to-Spend
+![Smart Budgets & Safe-to-Spend](docs/screenshots/smart-budgets-safe-to-spend.png)
 
 ---
 
